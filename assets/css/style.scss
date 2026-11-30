@@ -243,6 +243,7 @@
 .course-topics li { margin-bottom: 6px; }
 .course-card > .course-result { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink); }
 .course-card > .course-price { margin: 4px 0 24px; font-size: 46px; font-weight: 700; line-height: 1.1; letter-spacing: -.045em; color: var(--ink); }
+.course-card > .course-price-text { font-size: 30px; line-height: 50.6px; letter-spacing: -.03em; }
 .course-price span { display: block; margin-top: 8px; font-size: 14px; font-weight: 500; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
 .course-format .course-checklist { margin-bottom: 30px; }
 .course-format .action-link { margin-top: auto; align-self: start; }
@@ -344,6 +345,7 @@
     .course-split, .course-grid, .course-grid-three { grid-template-columns: 1fr; }
     .course-split { gap: 28px; }
     .course-card > .course-price { font-size: 40px; }
+    .course-card > .course-price-text { font-size: 28px; line-height: 44px; }
 }
 
 @media (max-width: 480px) {

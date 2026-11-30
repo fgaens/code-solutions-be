@@ -142,12 +142,12 @@ projects:
     screenshot_caption: Rewards earned through completed demonstration rounds. The displayed scores and response times are synthetic examples, not evidence of learning outcomes.
 
 course:
-  description: "Personal AI training without jargon: writing and documents, research and planning, working safely, and autonomous agents. One-on-one or for your group, in Dutch or English."
+  description: "Practical AI training without jargon: writing and documents, research and planning, working safely, and autonomous agents. As self-study, one-on-one online or for your group, in Dutch or English."
   hero:
     eyebrow: Practical AI training
     title: AI for everyday life
     subtitle: From your first question to an agent that handles tasks independently
-    lead: Personal, hands-on training in ChatGPT, Claude, Gemini and Copilot. You learn to apply AI to your own work and administration, to assess its output critically, and to delegate recurring tasks to an agent.
+    lead: Hands-on training in ChatGPT, Claude, Gemini and Copilot, as self-study, one-on-one online or for your group. You learn to apply AI to your own work and administration, to assess its output critically, and to delegate recurring tasks to an agent.
     cta-formats: View formats and prices
     cta-programme: View the programme
 
@@ -235,43 +235,46 @@ course:
 
   formats:
     eyebrow: Formats and prices
-    title: One-on-one or for your group.
-    intro: Each session is built around your own questions, on your own device. One module usually takes one session.
-    vat-note: "Prices exclude 21% VAT. Including VAT: €119.79, €544.50 and €393.25."
+    title: Self-study, one-on-one or for your group.
+    intro: Choose the format that suits you. One module usually takes one session, or about an hour and a half of self-study.
+    vat-note: "Prices exclude 21% VAT. Including VAT: €35.09 per self-study module, €119.79 per session and €544.50 for the full programme."
     items:
+      - name: Self-study
+        tagline: At your own pace
+        price: "€29"
+        unit: per module
+        features:
+          - Workbook as a PDF, with step-by-step instructions, screenshots and exercises on your own device
+          - One-page quick-reference card and practice material included
+          - After payment you receive everything by email
+          - "Available now: module 1, Getting started. The other modules will follow"
+        cta: Order the workbook
+        subject: AI for everyday life - self-study module 1
       - name: Personal session
-        tagline: One-on-one
+        tagline: One-on-one, online
         price: "€99"
         unit: per 1.5-hour session
         features:
-          - 1.5 hours one-on-one, tailored to your questions and your device
+          - 1.5 hours one-on-one by video call, tailored to your questions and your device
           - You choose the modules and the number of sessions
-          - Location and time by arrangement
+          - "Full programme of five sessions: €450, a saving of €45"
+          - The module 1 workbook is included
+          - On location in Flanders on request
           - Also available as a gift voucher
         cta: Book a session
         subject: AI for everyday life - personal session
-      - name: Full programme
-        tagline: One-on-one, five sessions
-        price: "€450"
-        unit: for 5 sessions
-        features:
-          - Five 1.5-hour one-on-one sessions
-          - All five modules, tailored to your questions and your device
-          - Planned at your own pace, location and time by arrangement
-          - €45 less than five separate sessions
-        cta: Book the programme
-        subject: AI for everyday life - full programme
-      - name: For your group
-        tagline: On location
-        price: "€325"
-        unit: per session
+      - name: Group session
+        tagline: For your group, on location
+        price: On request
+        quote: true
+        unit: quote tailored to your group
         features:
           - Presentation with live demonstrations, about 2 hours
           - Participants practise on their own smartphone
-          - On location in Flanders, travel included
+          - On location in Flanders
           - In Dutch or English
-        cta: Request a date
-        subject: AI for everyday life - group session
+        cta: Request a quote
+        subject: AI for everyday life - group session quote
 
   faq:
     eyebrow: Frequently asked questions
@@ -280,18 +283,22 @@ course:
       - question: Do I need technical knowledge?
         answer: No. If you can send an email and search the internet, you can follow every module, including the one on agents.
       - question: What do I need?
-        answer: A smartphone, tablet or computer with an internet connection. The free versions of the assistants are sufficient to start, and we show you how to set them up. The module on agents usually requires a paid subscription.
-      - question: In which language are the sessions given?
-        answer: In Dutch or English, as you prefer.
+        answer: A smartphone, tablet or computer with an internet connection. For an online session, a computer with a camera and microphone works best. The free versions of the assistants are sufficient to start, and we show you how to set them up. The module on agents usually requires a paid subscription.
+      - question: How does self-study work?
+        answer: You order by email and receive a payment request. After payment we send you the workbook as a PDF, together with the quick-reference card and the practice material. You work through the module on your own, on your own device. Module 1 is available now; the other modules will follow. If you would like guidance afterwards, you can book a personal session.
+      - question: How does an online session work?
+        answer: By video call. You receive a link and a short checklist beforehand. During the session you share your screen, so we can follow along while you work on your own device. A session on location in Flanders is possible on request.
+      - question: In which language?
+        answer: The sessions and the workbooks are available in Dutch or English, as you prefer.
       - question: Is it safe to use AI?
         answer: "Yes, provided you know its limits. One module is dedicated to this: which information you should not share, how to verify an answer and how to recognise fraudulent messages."
       - question: Can I cancel?
-        answer: Yes. You can cancel free of charge up to 14 days after booking. If a session has already taken place by then, you pay for that session only. If you do not complete the full programme, the sessions you followed are charged at the single-session price of €99.
+        answer: Yes. You can cancel a session free of charge up to 14 days after booking. If a session has already taken place by then, you pay for that session only. If you do not complete the full programme, the sessions you followed are charged at the single-session price of €99. You can cancel a self-study workbook free of charge as long as we have not sent it. When you order, you ask us to deliver it immediately after payment and confirm that your right of withdrawal ends at that point.
       - question: Can I give a session as a gift?
         answer: Yes. You can buy a gift voucher for one or more sessions. Send us an email; after payment you receive the voucher to print or forward.
 
   closing:
     eyebrow: Questions?
     title: Not sure whether this suits you?
-    text: Tell us what you would like to use AI for. We will tell you honestly whether these sessions are the right fit.
+    text: Tell us what you would like to use AI for. We will tell you honestly whether this course is the right fit, and in which format.
     subject: AI for everyday life - question

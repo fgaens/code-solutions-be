@@ -99,7 +99,7 @@ layout: compress
                     <article class="course-card course-format">
                         <p class="course-label">{{ format.tagline }}</p>
                         <h3>{{ format.name }}</h3>
-                        <p class="course-price">{{ format.price }}<span>{{ format.unit }}</span></p>
+                        <p class="course-price{% if format.quote %} course-price-text{% endif %}">{{ format.price }}<span>{{ format.unit }}</span></p>
                         <ul class="course-checklist" role="list">
                             {% for feature in format.features %}
                             <li>{% include icon.html name='check' %}<span>{{ feature }}</span></li>

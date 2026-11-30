@@ -141,12 +141,12 @@ projects:
     screenshot_caption: Beloningen verdiend door demonstratierondes af te werken. De getoonde scores en antwoordtijden zijn synthetische voorbeelden, geen bewijs van leerresultaten.
 
 course:
-  description: "Persoonlijke AI-opleiding zonder vakjargon: teksten en documenten, onderzoek en planning, veilig werken en autonome agents. Eén op één of voor je groep, in het Nederlands of het Engels."
+  description: "Praktische AI-opleiding zonder vakjargon: teksten en documenten, onderzoek en planning, veilig werken en autonome agents. Als zelfstudie, één op één online of voor je groep, in het Nederlands of het Engels."
   hero:
     eyebrow: Praktische AI-opleiding
     title: AI voor elke dag
     subtitle: Van je eerste vraag tot een agent die zelfstandig taken uitvoert
-    lead: Persoonlijke, praktijkgerichte begeleiding in ChatGPT, Claude, Gemini en Copilot. Je leert AI toepassen op je eigen werk en administratie, de resultaten kritisch beoordelen en terugkerende taken overdragen aan een agent.
+    lead: Praktijkgerichte opleiding in ChatGPT, Claude, Gemini en Copilot, als zelfstudie, één op één online of voor je groep. Je leert AI toepassen op je eigen werk en administratie, de resultaten kritisch beoordelen en terugkerende taken overdragen aan een agent.
     cta-formats: Bekijk formules en prijzen
     cta-programme: Bekijk het programma
 
@@ -234,43 +234,46 @@ course:
 
   formats:
     eyebrow: Formules en prijzen
-    title: Eén op één of voor je groep.
-    intro: Elke sessie is opgebouwd rond je eigen vragen, op je eigen toestel. Eén module neemt doorgaans één sessie in beslag.
-    vat-note: "Prijzen exclusief 21% btw. Inclusief btw: € 119,79, € 544,50 en € 393,25."
+    title: Zelfstudie, één op één of voor je groep.
+    intro: Kies de vorm die bij je past. Eén module neemt doorgaans één sessie in beslag, of ongeveer anderhalf uur zelfstudie.
+    vat-note: "Prijzen exclusief 21% btw. Inclusief btw: € 35,09 per module zelfstudie, € 119,79 per sessie en € 544,50 voor het volledige programma."
     items:
+      - name: Zelfstudie
+        tagline: Op je eigen tempo
+        price: "€ 29"
+        unit: per module
+        features:
+          - Werkboek als pdf, met uitleg stap voor stap, schermafbeeldingen en oefeningen op je eigen toestel
+          - Snelkaart van één pagina en oefenmateriaal inbegrepen
+          - Je ontvangt alles per e-mail, na betaling
+          - "Nu beschikbaar: module 1, Aan de slag. De andere modules volgen"
+        cta: Bestel het werkboek
+        subject: AI voor elke dag - zelfstudie module 1
       - name: Persoonlijke sessie
-        tagline: Eén op één
+        tagline: Eén op één, online
         price: "€ 99"
         unit: per sessie van 1,5 uur
         features:
-          - 1,5 uur één op één, afgestemd op jouw vragen en jouw toestel
+          - 1,5 uur één op één via videogesprek, afgestemd op jouw vragen en jouw toestel
           - Je kiest zelf de modules en het aantal sessies
-          - Plaats en tijdstip in overleg
+          - "Volledig programma van vijf sessies: € 450, € 45 voordeliger"
+          - Het werkboek van module 1 is inbegrepen
+          - Op locatie in Vlaanderen kan op aanvraag
           - Ook beschikbaar als cadeaubon
         cta: Boek een sessie
         subject: AI voor elke dag - persoonlijke sessie
-      - name: Volledig programma
-        tagline: Eén op één, vijf sessies
-        price: "€ 450"
-        unit: voor 5 sessies
-        features:
-          - Vijf sessies van 1,5 uur, één op één
-          - Alle vijf modules, afgestemd op jouw vragen en jouw toestel
-          - Gepland op jouw tempo, plaats en tijdstip in overleg
-          - € 45 voordeliger dan vijf losse sessies
-        cta: Boek het programma
-        subject: AI voor elke dag - volledig programma
-      - name: Voor je groep
-        tagline: Op locatie
-        price: "€ 325"
-        unit: per sessie
+      - name: Groepssessie
+        tagline: Voor je groep, op locatie
+        price: Op aanvraag
+        quote: true
+        unit: offerte op maat van je groep
         features:
           - Presentatie met live demonstraties, ongeveer 2 uur
           - Deelnemers oefenen op hun eigen smartphone
-          - Op locatie in Vlaanderen, verplaatsing inbegrepen
+          - Op locatie in Vlaanderen
           - In het Nederlands of het Engels
-        cta: Vraag een datum
-        subject: AI voor elke dag - groepssessie
+        cta: Vraag een offerte
+        subject: AI voor elke dag - offerte groepssessie
 
   faq:
     eyebrow: Veelgestelde vragen
@@ -279,18 +282,22 @@ course:
       - question: Heb ik technische kennis nodig?
         answer: Nee. Als je een e-mail kan versturen en iets kan opzoeken op het internet, kan je elke module volgen, ook die over agents.
       - question: Wat heb ik nodig?
-        answer: Een smartphone, tablet of computer met internetverbinding. De gratis versies van de assistenten volstaan om te starten, en we tonen hoe je ze instelt. Voor de module over agents is doorgaans een betalend abonnement nodig.
-      - question: In welke taal worden de sessies gegeven?
-        answer: In het Nederlands of het Engels, naar jouw voorkeur.
+        answer: Een smartphone, tablet of computer met internetverbinding. Voor een online sessie gebruik je bij voorkeur een computer met camera en microfoon. De gratis versies van de assistenten volstaan om te starten, en we tonen hoe je ze instelt. Voor de module over agents is doorgaans een betalend abonnement nodig.
+      - question: Hoe werkt zelfstudie?
+        answer: Je bestelt per e-mail en ontvangt een betaalverzoek. Na betaling sturen we je het werkboek als pdf, samen met de snelkaart en het oefenmateriaal. Je doorloopt de module zelfstandig, op je eigen toestel. Module 1 is nu beschikbaar; de andere modules volgen. Wil je daarna toch begeleiding, dan kan je een persoonlijke sessie boeken.
+      - question: Hoe verloopt een online sessie?
+        answer: Via een videogesprek. Je ontvangt vooraf een link en een korte checklist. Tijdens de sessie deel je je scherm, zodat we meekijken terwijl je op je eigen toestel werkt. Een sessie op locatie in Vlaanderen kan op aanvraag.
+      - question: In welke taal?
+        answer: De sessies en de werkboeken zijn er in het Nederlands of het Engels, naar jouw voorkeur.
       - question: Is het veilig om AI te gebruiken?
         answer: "Ja, op voorwaarde dat je de grenzen kent. Eén module is hieraan gewijd: welke informatie je beter niet deelt, hoe je een antwoord controleert en hoe je frauduleuze berichten herkent."
       - question: Kan ik annuleren?
-        answer: Ja. Je kan kosteloos annuleren tot 14 dagen na je boeking. Heeft er dan al een sessie plaatsgevonden, dan betaal je alleen die sessie. Werk je het volledige programma niet af, dan betaal je de gevolgde sessies aan de prijs van een losse sessie, € 99.
+        answer: Ja. Een sessie kan je kosteloos annuleren tot 14 dagen na je boeking. Heeft er dan al een sessie plaatsgevonden, dan betaal je alleen die sessie. Werk je het volledige programma niet af, dan betaal je de gevolgde sessies aan de prijs van een losse sessie, € 99. Een werkboek voor zelfstudie kan je kosteloos annuleren zolang we het niet verstuurd hebben. Bij je bestelling vraag je ons het meteen na betaling te bezorgen en bevestig je dat je herroepingsrecht daarmee vervalt.
       - question: Kan ik een sessie cadeau geven?
         answer: Ja. Je kan een cadeaubon kopen voor één of meerdere sessies. Stuur ons een e-mail; na betaling ontvang je de bon, die je kan afdrukken of doorsturen.
 
   closing:
     eyebrow: Vragen?
     title: Twijfel je of dit bij je past?
-    text: Vertel ons waarvoor je AI wil inzetten. We zeggen je eerlijk of deze sessies daarvoor geschikt zijn.
+    text: Vertel ons waarvoor je AI wil inzetten. We zeggen je eerlijk of deze opleiding daarvoor geschikt is, en in welke vorm.
     subject: AI voor elke dag - vraag

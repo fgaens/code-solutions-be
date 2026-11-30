@@ -1,6 +1,6 @@
 ## Purpose
 
-Present the "AI for everyday life" course in English and Dutch, so that visitors understand the programme, formats, and prices and can request a session by email.
+Present the "AI for everyday life" course in English and Dutch, so that visitors understand the programme, formats, and prices and can order the workbook, book a session, or request a group quote by email.
 
 ## ADDED Requirements
 
@@ -29,25 +29,35 @@ The page SHALL list five modules in order: getting started; writing and document
 
 ### Requirement: Formats and prices are shown with a VAT-inclusive amount
 
-The page SHALL present exactly three formats: a one-on-one session at €99 per 1.5 hours, a full programme of five one-on-one sessions at €450, and a group session at €325 per session, all excluding VAT. The page SHALL state the VAT-inclusive amount for each price. The page SHALL NOT offer online lessons, a self-paced course, or a waiting list.
+The page SHALL present exactly three formats: self-study at €29 per module, a one-on-one online session at €99 per 1.5 hours, and a group session on location priced by quote. The one-on-one format SHALL state the full programme of five sessions at €450 and that a session on location is possible on request. The self-study format SHALL state that module 1 is available and that the other modules follow. Prices SHALL exclude VAT, and the page SHALL state the VAT-inclusive amount for each price shown. The group format SHALL NOT show a price. The page SHALL NOT offer a self-paced video course, a waiting list, or a download of the workbook.
 
 #### Scenario: English prices
 - **WHEN** a visitor opens the formats section on `/ai-everyday.html`
-- **THEN** the cards show "€99" per 1.5-hour session, "€450" for 5 sessions and "€325" per session
-- **AND** a note states that prices exclude 21% VAT and gives €119.79, €544.50 and €393.25 including VAT
+- **THEN** the cards show "€29" per module, "€99" per 1.5-hour session and "On request"
+- **AND** the one-on-one card states the full programme of five sessions at €450
+- **AND** a note states that prices exclude 21% VAT and gives €35.09, €119.79 and €544.50 including VAT
 
 #### Scenario: Dutch prices
 - **WHEN** a visitor opens the formats section on `/nl/ai-everyday.html`
-- **THEN** the cards show "€ 99" per sessie van 1,5 uur, "€ 450" voor 5 sessies and "€ 325" per sessie
-- **AND** a note states "Prijzen exclusief 21% btw" and gives € 119,79, € 544,50 and € 393,25 including VAT
+- **THEN** the cards show "€ 29" per module, "€ 99" per sessie van 1,5 uur and "Op aanvraag"
+- **AND** the one-on-one card states the full programme of five sessions at € 450
+- **AND** a note states "Prijzen exclusief 21% btw" and gives € 35,09, € 119,79 and € 544,50 including VAT
 
-### Requirement: Visitors request a session by email
+### Requirement: Visitors order or request a format by email
 
 Each format card and the closing section SHALL offer an email link to the site's contact address with a subject that identifies the request. The page SHALL work without JavaScript.
 
 #### Scenario: Booking a personal session
 - **WHEN** a visitor activates "Book a session" / "Boek een sessie"
 - **THEN** their mail client opens a message to the site's contact address with a subject naming the personal session
+
+#### Scenario: Ordering the workbook
+- **WHEN** a visitor activates "Order the workbook" / "Bestel het werkboek"
+- **THEN** their mail client opens a message to the site's contact address with a subject naming self-study module 1
+
+#### Scenario: Requesting a group quote
+- **WHEN** a visitor activates "Request a quote" / "Vraag een offerte"
+- **THEN** their mail client opens a message to the site's contact address with a subject naming the group session quote
 
 ### Requirement: The course is reachable from shared navigation
 
