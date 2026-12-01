@@ -1,9 +1,9 @@
 ---
 title: SolarStash
 layout: post
-order: 1
+order: 2
 demo: /demos/solarstash.html
-featured: true
+featured: false
 category: projects.solarstash.category
 description: projects.solarstash.description
 post-image: /assets/images/projects/solarstash/cover.webp

@@ -69,6 +69,7 @@ collections:
 exclude:
   - AGENTS.md
   - openspec/
+  - social/
   - .opencode/
   - .sass-cache/
   - .jekyll-cache/

@@ -179,6 +179,10 @@
 .article-body.content code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #efedf9; color: #4e47ad; font-size: .85em; padding: .15em .35em; border-radius: 3px; }
 .article-body.content img { border-radius: 10px; }
 .article-body.content blockquote { background: var(--surface); border-left-color: #b2aaff; }
+.article-body.content figure.article-figure { margin: 44px 0; text-align: left; }
+.article-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.article-body.content .article-figure figcaption { margin-top: 12px; color: var(--muted); font-size: 14px; font-style: normal; line-height: 1.7; }
+@media (min-width: 1160px) { .article-body.content figure.article-figure { width: 1040px; max-width: none; } }
 .article-body.content table { display: block; max-width: 100%; overflow-x: auto; }
 .article-body + .entry-meta, .project-article > .entry-meta { margin-top: 36px; }
 .article-body + .entry-meta li, .project-article > .entry-meta li { padding: 4px 12px; background: var(--surface); border-radius: 100px; }

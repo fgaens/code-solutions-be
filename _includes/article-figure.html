@@ -1,0 +1,6 @@
+{% assign figure_root = site.baseurl_root %}
+{% if figure_root == nil %}{% assign figure_root = site.baseurl %}{% endif %}
+<figure class="article-figure">
+    <a href="{{ figure_root }}{{ include.src }}"><img src="{{ figure_root }}{{ include.src }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async"></a>
+    {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

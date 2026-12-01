@@ -119,6 +119,13 @@ demos:
 projects:
   demo_cta: Open the interactive demo
   demo_note: Runs in your browser with demonstration data. The interface is in Dutch, like the application itself.
+  energiecockpit:
+    category: Energy management
+    description: Our own office energy-management system. Automation and AI schedule the EV charger, heat pump and battery every quarter hour, cutting the electricity bill by 31%.
+    post-image-alt: Energiecockpit dashboard showing today's expected cost versus the cost without optimisation, a 4 kW peak, solar production, battery level, a quarter-hour price chart with the planned grid demand, device schedules and an AI-written explanation.
+    post-image-caption: The Energiecockpit "Today" screen on 27 November 2026. The interface is in Dutch; the schedule shows when each device runs, and the AI summary explains why.
+    screenshot_alt: Energiecockpit annual overview with savings since June, expected annual savings, average monthly peak, model accuracy, a monthly cost chart and a table comparing measured months with the model.
+    screenshot_caption: The annual overview compares measured months (June to November 2026) with the model and with a not-optimised reference that replays our own consumption with the old device behaviour.
   solarstash:
     category: Energy analytics
     description: Turning electricity-consumption data into clear battery and solar investment scenarios.

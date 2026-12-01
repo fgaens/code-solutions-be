@@ -10,21 +10,22 @@ layout: compress
     <main id="main-content" class="page-main">
         <div class="container">
             {% include blogpage-heading.html %}
-            {% if site.lang == 'nl' %}
-            {% assign root_url = site.baseurl_root %}
-            {% if root_url == nil %}{% assign root_url = site.baseurl %}{% endif %}
-            <div class="empty-state">
-                <p>Onze blogartikelen zijn momenteel alleen beschikbaar in het Engels.</p>
-                <a class="text-link" href="{{ root_url }}/blog.html" hreflang="en">Lees de Engelstalige blog</a>
-            </div>
-            {% elsif site.posts.size > 0 %}
+            {% if site.posts.size > 0 %}
             {% include search.html collection='blog' %}
             <div class="listing-grid" id="entry-list">
                 {% for post in site.posts %}
                 {% include blog-card.html %}
                 {% endfor %}
             </div>
-            {% else %}
+            {% endif %}
+            {% if site.lang == 'nl' %}
+            {% assign root_url = site.baseurl_root %}
+            {% if root_url == nil %}{% assign root_url = site.baseurl %}{% endif %}
+            <div class="empty-state">
+                <p>{% if site.posts.size > 0 %}Onze oudere blogartikelen zijn alleen beschikbaar in het Engels.{% else %}Onze blogartikelen zijn momenteel alleen beschikbaar in het Engels.{% endif %}</p>
+                <a class="text-link" href="{{ root_url }}/blog.html" hreflang="en">Lees de Engelstalige blog</a>
+            </div>
+            {% elsif site.posts.size == 0 %}
             <p class="empty-state">There are no articles to read yet.</p>
             {% endif %}
         </div>

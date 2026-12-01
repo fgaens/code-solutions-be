@@ -118,6 +118,13 @@ demos:
 projects:
   demo_cta: Open de interactieve demo
   demo_note: Draait in je browser met demonstratiedata, zonder account.
+  energiecockpit:
+    category: Energiebeheer
+    description: Ons eigen energiebeheersysteem op kantoor. Automatisatie en AI plannen laadpaal, warmtepomp en batterij elk kwartier en verlagen zo de stroomfactuur met 31%.
+    post-image-alt: Dashboard van de Energiecockpit met de verwachte kost van vandaag tegenover de kost zonder sturing, een piek van 4 kW, zonneproductie, batterijniveau, een grafiek met kwartierprijzen en de geplande netafname, planningen per toestel en een door AI geschreven uitleg.
+    post-image-caption: Het scherm "Vandaag" van de Energiecockpit op 27 november 2026. De planning toont wanneer elk toestel draait, en de AI-samenvatting legt uit waarom.
+    screenshot_alt: Jaaroverzicht van de Energiecockpit met de besparing sinds juni, de verwachte jaarbesparing, de gemiddelde maandpiek, de nauwkeurigheid van het model, een grafiek van de kost per maand en een tabel die gemeten maanden met het model vergelijkt.
+    screenshot_caption: Het jaaroverzicht vergelijkt de gemeten maanden (juni tot november 2026) met het model en met een referentie zonder sturing die ons eigen verbruik opnieuw doorrekent met het oude gedrag van de toestellen.
   solarstash:
     category: Energieanalyse
     description: Van elektriciteitsverbruiksgegevens naar heldere investeringsscenario's voor batterijen en zonnepanelen.

@@ -5,7 +5,7 @@
 {% if page.layout == 'blog' %}{% assign switch_path = '/blog.html' %}{% endif %}
 {% if page.layout == '404' %}{% assign switch_path = '/404.html' %}{% endif %}
 {% if page.layout == 'course' %}{% assign switch_path = '/ai-everyday.html' %}{% endif %}
-{% if page.collection == 'posts' %}{% assign switch_path = '/blog.html' %}{% endif %}
+{% if page.collection == 'posts' and page.translated != true %}{% assign switch_path = '/blog.html' %}{% endif %}
 {% if page.collection == 'services' %}{% assign switch_path = '/#services' %}{% endif %}
 <a class="skip-link" href="#main-content">{% t navigation.skip %}</a>
 <header class="site-header">
