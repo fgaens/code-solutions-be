@@ -2,13 +2,13 @@
 
 Zonnepanelen, een thuisbatterij, een warmtepomp en een laadpaal zijn elk op zich "slim", maar geen enkel toestel weet wat de andere doen. Met een dynamisch contract, kwartierprijzen en een capaciteitstarief kost dat gebrek aan afstemming geld.
 
-De Energiecockpit is ons eigen energiebeheersysteem voor het kantoor van Code Solutions. Het plant alle toestellen samen, elk kwartier, zonder nieuwe hardware.
+De Energiecockpit is ons eigen energiebeheersysteem voor het thuiskantoor van Code Solutions. Het plant alle toestellen samen, elk kwartier, zonder nieuwe hardware.
 
 ## Hoe het werkt
 
 - **Meten.** Live gegevens van een CT-meetklem op de hoofdkabel, de omvormer en batterij via Modbus, de laadpaal via OCPP en de lokale interface van de warmtepomp, allemaal samengebracht in Home Assistant.
 - **Voorspellen.** Een groot taalmodel (LLM) krijgt onze eigen kwartiergegevens en de weersvoorspelling en voorspelt daarmee zonneproductie en verbruik voor de komende 36 uur.
-- **Plannen.** Een optimalisatiealgoritme combineert die voorspellingen met de kwartierprijzen van de volgende dag en harde grenzen: de auto's zijn om 07:30 geladen, het huis blijft comfortabel en de netafname blijft onder een piekdoel van 4 kW. Het plan wordt elk kwartier herberekend.
+- **Plannen.** Een optimalisatiealgoritme combineert die voorspellingen met de kwartierprijzen van de volgende dag en vooraf gedefinieerde grenzen: de auto's zijn om 07:30 geladen, het huis blijft comfortabel en de netafname blijft onder een piekdoel van 4 kW. Het plan wordt elk kwartier herberekend.
 - **Sturen en uitleggen.** Home Assistant stuurt de toestellen aan, en hetzelfde taalmodel schrijft elke dag een korte uitleg bij het plan. Het model legt uit; het beslist niet.
 
 ## Resultaten

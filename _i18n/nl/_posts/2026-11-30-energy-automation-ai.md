@@ -21,36 +21,36 @@ Dezelfde dag, dezelfde auto, hetzelfde weer: **€9,03 in plaats van €11,52**.
 
 ## Geen nieuwe hardware
 
-Ons kantoor is aan huis, en de installatie stond er al: 7,6 kWp zonnepanelen, een thuisbatterij van 10 kWh, een lucht-waterwarmtepomp, een laadpaal van 11 kW voor onze twee auto's (een plug-inhybride en een volledig elektrische) en een digitale meter met een dynamisch contract.
+Ons kantoor is thuis, en de installatie stond er al: 7,6 kWp zonnepanelen, een thuisbatterij van 10 kWh, een lucht-waterwarmtepomp, een laadpaal van 11 kW voor onze twee auto's (een plug-inhybride en een volledig elektrische) en een digitale meter met een dynamisch contract.
 
-Al die toestellen heten "slim". Alleen is elk toestel enkel slim voor zichzelf. De laadpaal weet niet dat er een warmtepomp is. De batterij ontlaadt ’s nachts, net wanneer stroom het goedkoopst is, en is leeg tegen de avondpiek. En geen enkel toestel houdt rekening met het **capaciteitstarief**: het deel van je Vlaamse elektriciteitsfactuur dat afhangt van je hoogste kwartierpiek van de maand.
+Al die toestellen zijn "slim". Alleen is elk toestel enkel slim voor zichzelf. De laadpaal weet niet dat er een warmtepomp is. De batterij ontlaadt ’s nachts, net wanneer stroom het goedkoopst is, en is leeg tegen de avondpiek. En geen enkel toestel houdt rekening met het **capaciteitstarief**: dat deel van je Vlaamse elektriciteitsfactuur dat afhangt van je hoogste kwartierpiek van die maand.
 
 Intussen verandert de stroomprijs elk kwartier. Sinds oktober 2025 rekent de day-aheadmarkt in kwartieren, en met een dynamisch contract kost het duurste kwartier van de dag al snel het dubbele van het goedkoopste. Dat is geen probleem, maar een kans. Op voorwaarde dat iemand, of iets, oplet.
 
-## Wat we bouwden, in vier lagen
+## Wat we bouwden, in vier dimensies
 
-**1. Meten.** Een CT-meetklem op de hoofdkabel meet live verbruik en injectie en stuurt die gegevens naar Home Assistant. De omvormer en de batterij lezen we uit via Modbus, de laadpaal spreekt OCPP en de warmtepomp heeft een eigen lokale interface. In de databank zat al twee jaar aan historiek.
+**1. Meten.** Een CT-meetklem op de hoofdkabel meet live verbruik en injecties en stuurt die gegevens naar Home Assistant. De omvormer en de batterij lezen we uit via Modbus, de laadpaal communiceert via OCPP en de warmtepomp heeft een eigen lokale interface. Op deze manier verzamelden we al twee jaar data.
 
-**2. Voorspellen. Hier bewijst AI zijn waarde.** Een groot taalmodel (LLM) krijgt onze eigen kwartiergegevens en de weersvoorspelling, en voorspelt daarmee hoeveel zonnestroom we de komende 36 uur opwekken en hoeveel we verbruiken. Het pikt patronen op die je met vaste regels nooit vangt: op woensdag werken we thuis, in het weekend koken we een uur later, en in de winter zakt de zon achter het dak van de buren, waardoor de panelen minder opbrengen. Elke week leggen we de voorspellingen naast wat er echt gebeurde, en met de grootste missers verfijnen we de instructies van het model.
+**2. Voorspellen. Hier bewijst AI zijn waarde.** Een groot taalmodel (LLM) krijgt onze kwartiergegevens en de weersvoorspelling, en voorspelt daarmee hoeveel zonnestroom we de komende 36 uur opwekken en hoeveel we verbruiken. Het herkent patronen die je met vaste regels nooit zou ontdekken: op woensdag werken we thuis, in het weekend koken we een uur later, en in de winter zakt de zon achter het dak van de buren, waardoor de panelen minder opbrengen. Elke week vergelijken we de voorspellingen met wat er echt gebeurde, en met de grootste missers verfijnen we de instructies van het model.
 
-**3. Plannen.** Elke namiddag, zodra de kwartierprijzen voor morgen bekend zijn, maakt een optimalisatiealgoritme een planning voor elk toestel voor de komende 36 uur. Dat gebeurt binnen harde grenzen die we zelf vastleggen:
+**3. Plannen.** Elke namiddag, zodra de kwartierprijzen voor morgen bekend zijn, maakt een optimalisatiealgoritme een planning voor elk toestel voor de komende 36 uur. Dat gebeurt binnen vooraf gedefinieerde grenzen die we zelf vastleggen:
 
 - de auto's zijn om 07:30 altijd voldoende opgeladen;
 - de binnentemperatuur blijft binnen onze comfortzone;
 - huishoudtoestellen zoals de vaatwasser zijn tegen de volgende ochtend klaar;
 - de netafname blijft waar mogelijk onder ons piekdoel van 4 kW.
 
-Elk kwartier rekent het systeem het plan opnieuw door met verse metingen. Schuift er vroeger dan voorspeld een wolk voor de zon, dan past het plan zich gewoon aan.
+Elk kwartier analyseert het systeem het plan opnieuw met verse metingen. Schuift er vroeger dan voorspeld een wolk voor de zon, dan past het plan zich gewoon aan.
 
 **4. Sturen.** Home Assistant voert het plan uit: het regelt de laadstroom, past de insteltemperatuur van de warmtepomp aan zodat het huis voorverwarmt tijdens goedkope of zonnige uren, laat de batterij laden of ontladen of haar lading vasthouden, en start huishoudtoestellen op afstand.
 
 {% include article-figure.html src="/assets/images/2026-11-30-energy/cockpit-today.webp" alt="Dashboard van de Energiecockpit voor 27 november 2026, met een verwachte kost van €9,03 tegenover €11,52 zonder sturing, een piek van 4,0 kW, 6,4 kWh zonne-energie, een batterij op 56%, een grafiek met de kwartierprijzen en de geplande netafname, de planning van laadpaal, warmtepomp, vaatwasser en batterij, en een door AI geschreven uitleg bij het plan." caption="Ons dashboard, de Energiecockpit, op 27 november om 14:45. De balken tonen wat elk toestel doet; het paneel rechts legt in gewone taal uit waarom." %}
 
-Op dat scherm heeft hetzelfde taalmodel nog een tweede taak: het vat het plan elke dag samen in een korte, leesbare uitleg. *Waarom laadde de batterij om drie uur ’s nachts?* Het antwoord staat gewoon op het dashboard. Het model legt het plan uit, maar beslist zelf niets.
+Op dit scherm heeft hetzelfde taalmodel nog een tweede taak: het vat het plan elke dag samen in een korte, leesbare uitleg. *Waarom laadde de batterij om drie uur ’s nachts?* Het antwoord staat gewoon op het dashboard. Het model legt het plan uit, maar beslist zelf niets.
 
 ## De cijfers na zes maanden
 
-Wat er zonder sturing zou zijn gebeurd, kun je niet meten. Daarom kozen we de beste benadering: we namen ons echte kwartierverbruik en rekenden het opnieuw door met het oude gedrag (de auto laadt meteen bij thuiskomst, de warmtepomp volgt haar eigen thermostaat, de batterij staat in standaardmodus), tegen dezelfde prijzen en tarieven. Zo krijg je een eerlijke referentie "zonder sturing". Daarvoor gebruikten we de simulatie-engine die we oorspronkelijk voor [SolarStash]({{ site.baseurl }}/projects/solarstash) bouwden.
+Wat er zonder sturing zou zijn gebeurd, kun je niet meten. Daarom kozen we de beste benadering: we namen ons echte kwartierverbruik en rekenden het opnieuw uit met het oude gedrag (de auto laadt meteen bij thuiskomst, de warmtepomp volgt haar eigen thermostaat, de batterij staat in standaardmodus), tegen dezelfde prijzen en tarieven. Zo krijg je een eerlijke referentie "zonder sturing". Daarvoor gebruikten we de simulatie-engine die we oorspronkelijk voor [SolarStash]({{ site.baseurl }}/projects/solarstash) bouwden.
 
 Van juni tot november 2026:
 
@@ -92,9 +92,9 @@ Twee kanttekeningen. Ten eerste liggen de herfstpieken (rond 6 kW) nog boven ons
 
 {% include article-figure.html src="/assets/images/2026-11-30-energy/cockpit-year.webp" alt="Jaaroverzicht in de Energiecockpit: €257 bespaard sinds juni, €675 verwachte besparing per jaar, een gemiddelde maandpiek van 4,6 kW tegenover 11,2 kW en werkelijke kosten die 3,9% boven het model liggen, met een grafiek van de kost per maand en een tabel met de gemeten maanden." caption="Het jaaroverzicht in ons dashboard zet elke gemeten maand naast het model en naast de referentie zonder sturing." %}
 
-## Wat AI doet, en wat niet
+## Wat AI doet en wat niet
 
-AI voorspelt en legt uit. De beslissingen neemt een optimalisatiealgoritme, binnen grenzen die wij bepalen, en iedereen thuis kan het plan met één tik bijsturen. Valt de internetverbinding weg, dan schakelt elk toestel terug naar zijn eigen, veilige standaardgedrag. Zo kijken we naar AI in het algemeen: inzetten waar het iets toevoegt, binnen duidelijke grenzen, en altijd met een mens aan het stuur.
+AI voorspelt en legt uit. De beslissingen neemt een optimalisatiealgoritme, binnen grenzen die wij bepalen, en iedereen thuis kan het plan met een klik bijsturen. Valt de internetverbinding weg, dan schakelt elk toestel terug naar zijn eigen, veilige standaardgedrag. Zo kijken we naar AI in het algemeen: inzetten waar het iets toevoegt, binnen duidelijke grenzen, en altijd met een mens aan het stuur.
 
 ## Werkt dit ook voor jou?
 
