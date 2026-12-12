@@ -118,6 +118,13 @@ demos:
 projects:
   demo_cta: Open de interactieve demo
   demo_note: Draait in je browser met demonstratiedata, zonder account.
+  kinglet:
+    category: Mailprogramma
+    description: Een AI-native mailprogramma waarin Claude en Codex via MCP-tools je mails sorteren en doorzoeken én antwoorden opstellen. Jij houdt de touwtjes in handen.
+    post-image-alt: De inbox van Kinglet met door AI gelabelde mails (To do, Needs reply, Updates, Promotions). Ernaast staat een geopende mail met links naar werkitems in GitHub, GitLab, Jira en Linear, plus voorgestelde acties voor de assistent.
+    post-image-caption: De echte interface van Kinglet met een demomailbox. Alle afzenders, mails en werkitems zijn fictief.
+    screenshot_alt: "In het assistentpaneel van Kinglet stelt Claude twee meerkeuzevragen voordat hij een antwoord op een lunchuitnodiging opstelt: welke toon het antwoord moet hebben en of donderdag om 12.30 uur past."
+    screenshot_caption: Voordat de assistent een antwoord opstelt, vraagt hij welke toon je wilt en of het voorgestelde uur past. Fictieve demomailbox.
   energiecockpit:
     category: Energiebeheer
     description: Ons eigen energiebeheersysteem op kantoor. Automatisatie en AI plannen laadpaal, warmtepomp en batterij elk kwartier en verlagen zo de stroomfactuur met 31%.

@@ -1,7 +1,7 @@
 ---
 title: Tafeltuin
 layout: post
-order: 4
+order: 5
 demo: /demos/tafeltuin.html
 featured: false
 category: projects.tafeltuin.category

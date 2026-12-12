@@ -1,7 +1,7 @@
 ---
 title: Energiecockpit
 layout: post
-order: 1
+order: 2
 featured: true
 category: projects.energiecockpit.category
 description: projects.energiecockpit.description
