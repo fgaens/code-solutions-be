@@ -33,7 +33,7 @@ Kinglet only connects to services you set up yourself:
 
 When you sign in with Google, Kinglet asks for the `https://mail.google.com/` scope and your email address. It uses them only to read, send and organise the mail of that account over IMAP and SMTP, on your computer.
 
-- The OAuth client is your own Google Cloud client. Its id and secret and the tokens Google issues are stored in `~/.kinglet/secrets` and are sent only to Google.
+- Kinglet signs in with the Google client built into the app, or with your own Google Cloud client when you save one. The tokens Google issues, and the id and secret of your own client, are stored in `~/.kinglet/secrets` and are sent only to Google.
 - Kinglet does not transfer Google user data to Code Solutions or to any third party. Mail reaches an AI agent only when you use the assistant features, and then goes to the agent you installed and signed in to yourself.
 - Kinglet's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 

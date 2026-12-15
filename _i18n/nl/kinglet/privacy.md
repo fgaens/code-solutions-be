@@ -33,7 +33,7 @@ Kinglet maakt alleen verbinding met diensten die je zelf instelt:
 
 Wanneer je je aanmeldt met Google, vraagt Kinglet de scope `https://mail.google.com/` en je e-mailadres. Kinglet gebruikt die alleen om de mail van dat account te lezen, te versturen en te ordenen via IMAP en SMTP, op je eigen computer.
 
-- De OAuth-client is je eigen Google Cloud-client. Het id en het geheim ervan en de tokens die Google uitgeeft, staan in `~/.kinglet/secrets` en gaan alleen naar Google.
+- Kinglet meldt je aan met de Google-client die in de app ingebouwd is, of met je eigen Google Cloud-client als je er een bewaart. De tokens die Google uitgeeft, en het id en het geheim van je eigen client, staan in `~/.kinglet/secrets` en gaan alleen naar Google.
 - Kinglet geeft geen gebruikersgegevens van Google door aan Code Solutions of aan derden. Mail komt alleen bij een AI-agent terecht wanneer je de assistent gebruikt, en gaat dan naar de agent die je zelf geïnstalleerd hebt en waarbij je zelf aangemeld bent.
 - Het gebruik door Kinglet van informatie die via Google-API's ontvangen wordt, voldoet aan de [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), inclusief de Limited Use-vereisten.
 
