@@ -1,7 +1,7 @@
 ---
 title: BuurHuur
 layout: post
-order: 3
+order: 4
 demo: /demos/buurhuur.html
 featured: true
 category: projects.buurhuur.category

@@ -119,6 +119,13 @@ demos:
 projects:
   demo_cta: Open the interactive demo
   demo_note: Runs in your browser with demonstration data. The interface is in Dutch, like the application itself.
+  kinglet:
+    category: Email client
+    description: An AI-native email client where Claude and Codex triage, search and draft mail through MCP tools, while you stay in control.
+    post-image-alt: The Kinglet inbox with AI-applied labels (To do, Needs reply, Updates, Promotions). Beside it, an open message shows linked work items from GitHub, GitLab, Jira and Linear, along with suggested assistant actions.
+    post-image-caption: The real Kinglet interface with a demo mailbox. All senders, messages and work items are fictional.
+    screenshot_alt: "In Kinglet's assistant panel, Claude asks two multiple-choice questions before drafting a reply to a lunch invitation: what tone to use and whether Thursday at 12:30 works."
+    screenshot_caption: Before drafting a reply, the assistant asks which tone to use and whether the proposed time works. Fictional demo mailbox.
   energiecockpit:
     category: Energy management
     description: Our own office energy-management system. Automation and AI schedule the EV charger, heat pump and battery every quarter hour, cutting the electricity bill by 31%.
