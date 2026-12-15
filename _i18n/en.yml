@@ -148,6 +148,11 @@ projects:
     screenshot_alt: Tafeltuin completed-round screen showing answered questions, accuracy, response time, growth points, and three newly earned animals.
     screenshot_caption: Rewards earned through completed demonstration rounds. The displayed scores and response times are synthetic examples, not evidence of learning outcomes.
 
+kinglet:
+  privacy:
+    title: Kinglet privacy policy
+    description: Kinglet runs on your own computer. It has no server, no account and no telemetry, and it uses your Google data only to read, send and organise your own mail.
+
 course:
   description: "Practical AI training without jargon: writing and documents, research and planning, working safely, and autonomous agents. As self-study, one-on-one online or for your group, in Dutch or English."
   hero:

@@ -147,6 +147,11 @@ projects:
     screenshot_alt: Het scherm na een voltooide ronde in Tafeltuin met beantwoorde vragen, het percentage juiste antwoorden, antwoordtijd, groeipunten en drie nieuw verdiende dieren.
     screenshot_caption: Beloningen verdiend door demonstratierondes af te werken. De getoonde scores en antwoordtijden zijn synthetische voorbeelden, geen bewijs van leerresultaten.
 
+kinglet:
+  privacy:
+    title: Privacybeleid van Kinglet
+    description: Kinglet draait op je eigen computer. Er is geen server, geen account en geen telemetrie, en je Google-gegevens dienen alleen om je eigen mail te lezen, te versturen en te ordenen.
+
 course:
   description: "Praktische AI-opleiding zonder vakjargon: teksten en documenten, onderzoek en planning, veilig werken en autonome agents. Als zelfstudie, één op één online of voor je groep, in het Nederlands of het Engels."
   hero:
