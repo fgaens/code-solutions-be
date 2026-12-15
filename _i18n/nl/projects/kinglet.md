@@ -18,4 +18,4 @@ Kinglet is een pnpm-monorepo in TypeScript. De server gebruikt Effect en SQLite 
 
 Elke functie begon als een OpenSpec-specificatie en kreeg een eigen pull request. Bij elke pull request controleert CI de opmaak en de types, draait de linter en gaat na of de build slaagt. Ook worden de unittests uitgevoerd, en de integratietests gebruiken een GreenMail-mailserver.
 
-De screenshots tonen een demomailbox met fictieve mails. Kinglet is een persoonlijk project en is niet publiek beschikbaar.
+De screenshots tonen een demomailbox met fictieve mails. Kinglet is een persoonlijk project; de broncode staat [op GitHub](https://github.com/fgaens/kinglet) onder de MIT-licentie.

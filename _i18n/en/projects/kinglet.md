@@ -18,4 +18,4 @@ Kinglet is a pnpm monorepo written in TypeScript. The server uses Effect and SQL
 
 Every feature started as an OpenSpec specification and landed in its own pull request. For each pull request, CI checks formatting and types, runs the linter and verifies the build. It also runs unit tests and uses a GreenMail mail server for the integration tests.
 
-The screenshots show a demo mailbox with fictional messages. Kinglet is a personal project and is not publicly available.
+The screenshots show a demo mailbox with fictional messages. Kinglet is a personal project; the source code is [on GitHub](https://github.com/fgaens/kinglet) under the MIT licence.
