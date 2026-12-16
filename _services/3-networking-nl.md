@@ -2,7 +2,7 @@
 title: Netwerken
 layout: page
 lang: nl
-summary: Verbind je woning of bedrijf op een betrouwbare manier. Doordacht netwerkontwerp, de juiste apparatuur en installatie van begin tot eind.
+summary: Een betrouwbaar netwerk thuis of in je zaak. Wij zorgen voor het ontwerp, de keuze van de apparatuur en de installatie.
 image: "/assets/images/networking.jpeg"
 ---
 
@@ -10,8 +10,8 @@ We ontwerpen en installeren netwerken voor woningen en kleine bedrijven. Het doe
 
 ## Het juiste ontwerp en de juiste apparatuur
 
-We vertrekken van jouw situatie: het gebouw, het aantal gebruikers en toestellen, en waarvoor het netwerk dient. Op basis daarvan kiezen we apparatuur die bij je behoeften past.
+We bekijken de indeling van het gebouw, hoeveel mensen en toestellen verbinding moeten maken en waarvoor je het netwerk gebruikt. Zo weten we welke apparatuur je nodig hebt.
 
 ## Installatie en configuratie
 
-We installeren en configureren de apparatuur en integreren ze met wat je al hebt. Je krijgt ondersteuning van de keuze van de apparatuur tot de uiteindelijke ingebruikname, met als resultaat een netwerk dat goed presteert en degelijk beveiligd is.
+We installeren de nieuwe apparatuur, stellen ze in en sluiten ze aan op je bestaande netwerk. Daarna controleren we of alles goed en veilig samenwerkt.

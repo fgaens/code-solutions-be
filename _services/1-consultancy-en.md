@@ -2,20 +2,20 @@
 title: Consultancy
 layout: page
 lang: en
-summary: Strengthen your team with hands-on software expertise. From architecture and backend modernisation to frontend development and delivery.
+summary: Our developers work with your team to build new applications, modernise existing systems and make software easier to use.
 image: "/assets/images/consultancy.jpeg"
 ---
 
-We strengthen software teams with two complementary profiles: backend and architecture in the Java ecosystem, and frontend development with a focus on user experience. Together we cover the path from architecture and technical analysis to implementation, testing and delivery.
+We work alongside your team from the first design decisions through to testing and release. Our experience spans software architecture, backend and frontend development, and user experience.
 
 ## Backend and architecture
 
-Within the Java ecosystem we design architectures, carry out technical analyses and modernise existing backends. We define implementation and testing strategies and introduce CI/CD practices, so that changes reach production in a controlled way.
+We design applications, connect systems and help you update existing software in stages. We also set up automated testing and continuous integration and delivery (CI/CD) so your team can release changes reliably.
 
 ## Frontend and user experience
 
-We build interfaces around the people who use them: clear, consistent and easy to work with. User-centred design is part of the work from the start, not a layer added afterwards.
+We start by looking at the tasks people need to complete. That guides how we organise each screen, label controls and keep navigation consistent.
 
 ## Experience
 
-We have carried out assignments for large organisations. Our CVs give the details: [Frederick's CV](https://fgaens.github.io/curriculum-vitae/){:target="_blank"} and [Mieke's CV](https://mi3k3.github.io/curriculum-vitae/){:target="_blank"}.
+We’ve both worked with large organisations. You’ll find examples in [Frederick's CV](https://fgaens.github.io/curriculum-vitae/){:target="_blank"} and [Mieke's CV](https://mi3k3.github.io/curriculum-vitae/){:target="_blank"}.

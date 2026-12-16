@@ -1,6 +1,6 @@
 Last updated: 15 December 2026
 
-Kinglet is an open-source mail client made by Code Solutions. It runs on your own computer. There is no Kinglet server and no Kinglet account: Code Solutions does not collect, receive or store any of your data, and the application contains no analytics or telemetry.
+Kinglet is an open-source mail client made by Code Solutions. It runs on your own computer. You don’t need a Kinglet account. Code Solutions runs no central server for Kinglet and does not collect, receive or store any of your data. The app includes no analytics or telemetry.
 
 This policy covers the Kinglet application, not this website.
 

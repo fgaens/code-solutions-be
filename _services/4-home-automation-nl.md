@@ -2,28 +2,28 @@
 title: Automatisering & AI
 layout: page
 lang: nl
-summary: Maak werk en wonen eenvoudiger. Verbind bedrijfstools, automatiseer repetitieve taken en maak je woning slimmer, met AI waar het meerwaarde biedt.
+summary: Koppel je bedrijfssoftware, automatiseer terugkerende taken of maak je woning slimmer. We zetten AI in waar dat zinvol is.
 description: Praktische automatisering voor je bedrijf en woning, van verbonden workflows en AI-assistenten tot slimme verlichting en toegangscontrole.
 image: "/assets/images/home-automation.jpeg"
 ---
 
-Goede automatisering maakt het dagelijkse leven eenvoudiger. Of je nu minder tijd wilt besteden aan repetitief werk of je woning comfortabeler wilt maken: we verbinden de juiste tools en systemen rond jouw behoeften.
+Minder tijd kwijt zijn aan administratie? De verlichting automatisch laten aangaan als je thuiskomt? We koppelen de programma’s of toestellen die je al gebruikt.
 
-AI kan deel uitmaken van de oplossing, maar is niet het vertrekpunt. Voor voorspelbare taken gebruiken we duidelijke regels. AI zetten we in waar taal of ongestructureerde informatie het nuttig maakt.
+Voor voorspelbare taken volstaan vaak een paar vaste regels. AI komt van pas als je bijvoorbeeld informatie uit mails of documenten wil halen.
 
 ## Slimmere bedrijfsprocessen
 
-Verbind je bestaande applicaties zodat informatie op de juiste plek terechtkomt, zonder telkens te kopiëren of handmatig op te volgen. Denk aan binnenkomende aanvragen ordenen, gegevens tussen tools doorgeven of informatie voorbereiden voor de volgende stap in een proces.
+We laten je programma’s gegevens uitwisselen. Zo kan je een aanvraag automatisch bij de juiste collega laten terechtkomen, zonder dat iemand de gegevens hoeft over te typen.
 
-We bekijken de volledige workflow, inclusief uitzonderingen en de momenten waarop iemand een actie moet nakijken of goedkeuren.
+Samen bekijken we het hele proces. Wat gebeurt er bij een uitzondering? Wanneer moet iemand iets nakijken of goedkeuren?
 
 ## AI als praktische assistent
 
-AI kan helpen om informatie uit documenten te halen, aanvragen samen te vatten, conceptantwoorden voor te bereiden of goedgekeurde interne kennis beter doorzoekbaar te maken.
+AI kan helpen om informatie uit documenten te halen, aanvragen samen te vatten, een eerste antwoord op te stellen of informatie terug te vinden in goedgekeurde interne documenten.
 
-We spreken af tot welke informatie een assistent toegang krijgt, hoe de uitvoer wordt gecontroleerd en wanneer een taak terug naar je team gaat. Het doel is nuttige ondersteuning, niet een systeem dat zonder controle beslissingen in jouw plaats neemt.
+Jij bepaalt welke informatie de assistent mag raadplegen. Samen spreken we af hoe je het resultaat controleert en wanneer je team het overneemt.
 
-## Verbonden woningen
+## Een slimme woning
 
 Breng verlichting, slimme sloten, camera's en andere compatibele toestellen samen in routines die bij je dagelijkse leven passen. We richten ons op praktische integraties in bestaande woningen en vermijden waar mogelijk onnodige herbekabeling.
 
@@ -31,6 +31,6 @@ Bij toegangscontrole en andere gevoelige acties staan voorspelbaar gedrag en dui
 
 ## Begin klein. Houd de controle.
 
-We vertrekken van een concrete behoefte, kiezen een gerichte eerste stap en testen die in de omgeving waar ze gebruikt zal worden. Privacy, betrouwbaarheid en handmatige bediening horen vanaf het begin bij het ontwerp.
+We kiezen samen één taak en testen de automatisering bij jou thuis of in je zaak. Van bij het begin houden we rekening met je privacy, de betrouwbaarheid van het systeem en de mogelijkheid om zelf in te grijpen.
 
 [Vertel ons wat je eenvoudiger wilt maken](mailto:{{ site.email }})

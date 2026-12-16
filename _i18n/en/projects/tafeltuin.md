@@ -1,18 +1,18 @@
 ## A little practice, a growing garden
 
-Repetition is part of learning multiplication, but the experience does not need to feel repetitive. Tafeltuin is a Dutch-language practice app that pairs short exercise rounds with friendly feedback and a garden of collectible animals.
+Learning your times tables takes practice. In Tafeltuin, a Dutch-language app, children play short rounds and earn animals for their garden.
 
-The design gives learners control over the tables they practise and makes the next step clear, whether they are setting up a round, correcting an answer, or discovering a new animal.
+Children choose which tables to practise. If they get a question wrong, the app encourages them to try again.
 
-## Built around the practice loop
+## How a round works
 
 - **Choose your challenge.** Select multiplication tables, the number of questions, and a time limit.
-- **Practise comfortably.** Answer with a keyboard or large on-screen keypad, with encouraging correction when an answer is wrong.
-- **See progress.** Review accuracy, response times, and mistakes; explore session history and per-table progress.
+- **Type your answer.** Use the keyboard or tap the large number buttons on the screen.
+- **Track your progress.** Check your answers and response times, revisit earlier rounds and see how you’re doing on each table.
 - **Grow your collection.** Earn animal rewards through completed rounds, accuracy, consistent practice, and improvement.
 
 ## Small by design
 
-Tafeltuin uses TypeScript, Vite, and browser APIs rather than requiring accounts or a backend. Progress stays in local browser storage. A service worker caches the production app and its locally hosted font for offline revisits after the first successful load.
+Tafeltuin runs entirely in the browser, using TypeScript, Vite and browser APIs. It needs no account or backend. Progress is saved locally. A service worker caches the app and its font so you can play offline after the first visit.
 
-The visual refresh shares Code Solutions' typography and colour palette while keeping Tafeltuin's garden, animals, and generous touch targets. The screenshots show real gameplay states reached through automated demonstration rounds. They illustrate the software's behaviour, not a claim of proven educational effectiveness.
+We updated the colours and typography to match Code Solutions while keeping the garden, the animals and the large buttons. The screenshots come from automated practice rounds. They show how the app works and don’t measure learning outcomes.

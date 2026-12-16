@@ -29,7 +29,7 @@ navigation:
 services:
   consultancy:
     title: Consultancy
-    description: As an experienced software consultant and frontend-focused software developer...
+    description: Our developers work with your team to build new applications, modernise existing systems and make software easier to use.
   web:
     title: Website and web applications
     description: We specialize in designing and developing bespoke websites...
@@ -49,10 +49,10 @@ home:
   eyebrow: Technology with a human touch
   title: Good ideas.
   title_accent: Beautifully built.
-  description: From custom software to reliable networks and smart automation. We combine engineering and design so that technology works for you.
+  description: We design and build software, set up reliable networks and automate the tasks that take up your time.
   primary_cta: Discuss your project
   secondary_cta: Explore our services
-  note: Your ideas. Our expertise. A direct collaboration.
+  note: Work directly with the people building your project.
   visual_eyebrow: YOUR NEXT PROJECT
   visual_title: Built around you.
   visual_code: Engineering
@@ -61,28 +61,30 @@ home:
   visual_connected: Better connected
   visual_connected_note: Software. People. Spaces.
   expertise: Different disciplines. One connected approach.
+  expertise_software: Custom software
+  expertise_cloud: Cloud infrastructure
   expertise_design: Human-centred design
   expertise_systems: Connected systems
-  clients_title: A selection of our clients
+  clients_title: Some of our clients
   services_eyebrow: What we do
-  services_title: The right expertise for your next step.
-  services_description: Build something new, improve what you have, or connect the pieces. We turn technical challenges into practical solutions.
+  services_title: How can we help?
+  services_description: We can build something new, improve the systems you rely on or get them working together.
   service_details: View this service
   approach_eyebrow: How we work
   approach_title: Complex challenges. Clear thinking.
-  approach_description: No unnecessary layers. You work directly with the people who design and build your solution, from the first conversation to the final details.
-  step_one_title: Understand first
-  step_one_description: We listen, ask questions, and get to know your goals. The right solution starts with understanding the real problem.
+  approach_description: From our first conversation to the finishing touches, you work directly with the people who design and build your software or network.
+  step_one_title: Start by listening
+  step_one_description: We ask how you work, what gets in the way and what you’d like to change.
   step_two_title: Design with care
-  step_two_description: Solid architecture and considered design, working together. We choose technology that fits your needs, not the other way around.
+  step_two_description: We plan how the system will work and how people will use it. That guides our choice of technology.
   step_three_title: Build together
-  step_three_description: Open communication, hands-on development, and room for feedback. You stay involved as your idea takes shape.
+  step_three_description: We show you what’s working as we go, so you can try it out and tell us what needs adjusting.
   work_eyebrow: Our work
-  work_title: Thoughtful software. Working examples.
+  work_title: See what we’ve built.
   work_cta: Explore our projects
   contact_eyebrow: Contact
   contact_title: What would you like to build?
-  contact_description: A new idea, a technical challenge, or a system that could work better. Tell us what you have in mind.
+  contact_description: Have an idea for a project or a system that could work better? Tell us what you have in mind.
   footer_note: Thoughtful technology. Personal collaboration.
 
 demos:
@@ -93,27 +95,27 @@ demos:
   loading: Loading demo…
   open: Open in a new tab
   case: Read about this project
-  disclaimer: The demos use synthetic demonstration data and fictional accounts, and their interfaces are in Dutch, like the applications themselves. They show how the software behaves, not real customer results.
+  disclaimer: The demos are in Dutch and use simulated data and fictional accounts. The results are illustrative and don’t reflect actual customer outcomes.
   solarstash:
     tagline: Energy analytics
-    summary: Simulate a home battery against a full year of quarter-hourly meter data and see whether the investment holds up.
-    point_one: Move capacity, battery price, and tariffs, and watch savings, payback, and net present value recalculate.
-    point_two: All 35,040 intervals are simulated in the browser, interval by interval, including efficiency and power limits.
-    point_three: The value curve shows where a battery stops paying for itself, instead of recommending one regardless.
+    summary: Would a home battery pay for itself? Try it with a year’s worth of meter readings taken every 15 minutes.
+    point_one: Adjust the battery capacity, purchase price or electricity rates to see how they affect savings, payback time and net present value.
+    point_two: Your browser simulates all 35,040 intervals, taking battery efficiency and power limits into account.
+    point_three: The graph shows which battery sizes would pay for themselves, even if the answer is none.
     frame: SolarStash battery analysis demo
   buurhuur:
     tagline: Community platform
-    summary: Browse the neighbourhood catalogue and take a rental request through its full workflow, from both sides.
+    summary: See what’s available to rent nearby and follow a request from both the renter’s and the owner’s point of view.
     point_one: Search and filter the catalogue, then switch between the grid and list views.
-    point_two: Request an item from a neighbour, then accept or decline the requests that arrive for your own.
+    point_two: Ask to rent something from a neighbour, then accept or decline requests for your own items.
     point_three: Pause a listing to take it out of the catalogue, or publish a new one.
     frame: BuurHuur rental platform demo
   tafeltuin:
     tagline: Playful learning
-    summary: Choose your multiplication tables, play a practice round, and grow the garden of animals that rewards it.
-    point_one: Set the tables, round length, and time limit, then answer with the keyboard or the on-screen keypad.
-    point_two: Every answer counts towards accuracy, response time, and per-table progress.
-    point_three: Growth points unlock animals, the same reward loop that keeps learners coming back.
+    summary: Pick a times table, play a practice round and earn animals for your garden.
+    point_one: Choose the times tables, round length, and time limit, then answer with the keyboard or the on-screen keypad.
+    point_two: See how quickly and accurately you answer and track your progress for each times table.
+    point_three: Collect growth points to unlock new animals.
     frame: Tafeltuin multiplication practice demo
 
 projects:
@@ -121,35 +123,35 @@ projects:
   demo_note: Runs in your browser with demonstration data. The interface is in Dutch, like the application itself.
   kinglet:
     category: Email client
-    description: An AI-native email client where Claude and Codex triage, search and draft mail through MCP tools, while you stay in control.
+    description: With Kinglet, Claude Code and Codex can search your inbox, sort messages and draft replies. You decide which changes to approve.
     post-image-alt: The Kinglet inbox with AI-applied labels (To do, Needs reply, Updates, Promotions). Beside it, an open message shows linked work items from GitHub, GitLab, Jira and Linear, along with suggested assistant actions.
     post-image-caption: The real Kinglet interface with a demo mailbox. All senders, messages and work items are fictional.
     screenshot_alt: "In Kinglet's assistant panel, Claude asks two multiple-choice questions before drafting a reply to a lunch invitation: what tone to use and whether Thursday at 12:30 works."
     screenshot_caption: Before drafting a reply, the assistant asks which tone to use and whether the proposed time works. Fictional demo mailbox.
   energiecockpit:
     category: Energy management
-    description: Our own office energy-management system. Automation and AI schedule the EV charger, heat pump and battery every quarter hour, cutting the electricity bill by 31%.
+    description: We cut our home office electricity bill by 31% over six months by coordinating when our EV charger, heat pump and battery run.
     post-image-alt: Energiecockpit dashboard showing today's expected cost versus the cost without optimisation, a 4 kW peak, solar production, battery level, a quarter-hour price chart with the planned grid demand, device schedules and an AI-written explanation.
     post-image-caption: The Energiecockpit "Today" screen on 27 November 2026. The interface is in Dutch; the schedule shows when each device runs, and the AI summary explains why.
     screenshot_alt: Energiecockpit annual overview with savings since June, expected annual savings, average monthly peak, model accuracy, a monthly cost chart and a table comparing measured months with the model.
-    screenshot_caption: The annual overview compares measured months (June to November 2026) with the model and with a not-optimised reference that replays our own consumption with the old device behaviour.
+    screenshot_caption: The dashboard compares our bills from June to November 2026 with two estimates. One uses the new schedule and the other assumes we kept using our devices as before.
   solarstash:
     category: Energy analytics
-    description: Turning electricity-consumption data into clear battery and solar investment scenarios.
+    description: Use your electricity readings to see whether a home battery or solar panels would pay for themselves.
     post-image-alt: SolarStash battery analysis showing projected savings, payback, negative net present value, and energy-flow comparisons.
     post-image-caption: A running battery simulation using synthetic household data. These are modelled results, not measured customer savings or guaranteed returns.
     screenshot_alt: SolarStash battery-capacity optimisation with a net-present-value curve below zero across the tested capacities.
-    screenshot_caption: The optimisation view makes an unprofitable scenario explicit rather than recommending a battery regardless of the result. Synthetic demonstration data and assumptions.
+    screenshot_caption: With these simulated readings and assumptions, none of the battery sizes we tested would pay for themselves.
   buurhuur:
     category: Community platform
-    description: A neighbourhood rental-platform MVP connecting an item catalogue with owner tools and rental requests.
+    description: A prototype that lets neighbours list items for rent, compare daily rates and manage rental requests.
     post-image-alt: BuurHuur rental catalogue with search, categories, daily prices, and illustrated demo items including a drill, tent, and projector.
     post-image-caption: The real catalogue interface with fictional accounts and original demo illustrations, not live rental offers or product photographs.
     screenshot_alt: BuurHuur request-management screen showing outgoing rentals and incoming requests with accepted, cancelled, rejected, and pending statuses.
     screenshot_caption: Incoming and outgoing rental requests created through the application using fictional accounts. Pending requests can be accepted or declined by the owner.
   tafeltuin:
     category: Playful learning
-    description: Multiplication practice with encouraging feedback, collectible animal rewards, and progress stored in the browser.
+    description: Children practise their times tables and earn animals for their garden. Their progress is saved in the browser.
     post-image-alt: Tafeltuin practice setup with selectable multiplication tables, a colourful animal garden, and the next reward to unlock.
     post-image-caption: The actual Dutch-language practice screen after automated demo rounds. No real learner's history is shown.
     screenshot_alt: Tafeltuin completed-round screen showing answered questions, accuracy, response time, growth points, and three newly earned animals.
@@ -158,15 +160,15 @@ projects:
 kinglet:
   privacy:
     title: Kinglet privacy policy
-    description: Kinglet runs on your own computer. It has no server, no account and no telemetry, and it uses your Google data only to read, send and organise your own mail.
+    description: Kinglet runs on your own computer. It requires no Kinglet account, uses no remote Kinglet server and collects no telemetry, and it uses your Google data only to read, send and organise your own mail.
 
 course:
-  description: "Practical AI training without jargon: writing and documents, research and planning, working safely, and autonomous agents. As self-study, one-on-one online or for your group, in Dutch or English."
+  description: Learn to use AI for writing, research and planning, check its answers and set up an agent. Study independently, book a one-to-one video call or join a group session in English or Dutch.
   hero:
     eyebrow: Practical AI training
     title: AI for everyday life
     subtitle: From your first question to an agent that handles tasks independently
-    lead: Hands-on training in ChatGPT, Claude, Gemini and Copilot, as self-study, one-on-one online or for your group. You learn to apply AI to your own work and administration, to assess its output critically, and to delegate recurring tasks to an agent.
+    lead: Bring a task from your own day, like drafting an email or comparing quotes. You’ll learn to use ChatGPT, Claude, Gemini and Copilot, check their answers and set up an agent to handle recurring tasks.
     cta-formats: View formats and prices
     cta-programme: View the programme
 
@@ -174,10 +176,10 @@ course:
     eyebrow: Sound familiar?
     title: AI is widely available. Using it well takes practice.
     items:
-      - You tried ChatGPT, the answer was too generic to be useful, and you did not try again.
-      - People around you use AI every day, and you are unsure where it would add value for you.
-      - You do not know which answers you can rely on, or which information is safe to share.
-      - AI agents are widely discussed, but it is unclear what they could take over for you.
+      - You tried ChatGPT once and got such a vague answer that you left it at that.
+      - People around you use AI every day, but you’re unsure how it could help you.
+      - You’re unsure which answers to trust or what’s safe to share.
+      - You keep hearing about AI agents and wonder what they could do for you.
 
   path:
     eyebrow: How it works
@@ -185,23 +187,23 @@ course:
     intro: You work with your own questions, on your own device.
     steps:
       - name: Start
-        tagline: Ask effectively
-        text: You set up an assistant on your smartphone or computer and learn to phrase a request so that the first answer is usable.
-      - name: Use
+        tagline: Ask clearer questions
+        text: You set up an assistant on your smartphone or computer and learn to phrase a request so that you get a useful first answer.
+      - name: Practise
         tagline: Apply AI to real work
-        text: You use AI to draft emails and reports, summarise long documents, prepare meetings and compare options. You learn to verify the output and protect confidential information.
-      - name: Hand over
-        tagline: Let it run independently
+        text: You use AI to draft emails and reports, summarise long documents, prepare for meetings and compare options. You learn to verify the output and protect confidential information.
+      - name: Delegate
+        tagline: Give an agent a task
         text: You set up an agent that carries out a recurring task independently, within the limits you define.
 
   audience:
-    eyebrow: Who is it for
+    eyebrow: Who is it for?
     title: For anyone who wants to use AI well.
     items:
       - name: New to AI
         icon: home
         text: You use email and the internet on a smartphone or computer. No technical background is required.
-      - name: Self-employed and professionals
+      - name: Freelancers and other professionals
         icon: layers
         text: You already use AI and want to delegate recurring work to an agent, without learning to program.
       - name: Associations, libraries and municipalities
@@ -211,7 +213,7 @@ course:
   programme:
     eyebrow: Programme
     title: Five modules. Choose what you need.
-    intro: Each module ends with a concrete skill. You follow the modules that are relevant to you, at your own pace.
+    intro: Each module teaches a practical skill. Pick the ones you need and work through them at your own pace.
     module-label: Module
     result-label: "After this module you can:"
     tools: We compare ChatGPT, Claude, Gemini and Copilot side by side. The free versions are sufficient for the first four modules; the module on agents usually requires a paid subscription.
@@ -229,14 +231,14 @@ course:
           - Summarising long documents such as contracts, reports and terms and conditions
           - Turning meeting notes into minutes with action items
           - Translating and proofreading texts in Dutch, English and French
-        result: write a clear text faster and get to the core of a long document.
+        result: write more clearly in less time and pick out the main points of a long document.
       - name: Research, analysis and planning
         topics:
           - Researching a topic with source references, and comparing products, suppliers or quotes
           - "Analysing figures: from a spreadsheet or export to a clear overview"
           - Preparing a meeting, presentation or project plan
           - Saving your context and preferences, so you do not have to repeat them
-        result: prepare a decision or plan based on sources you can check.
+        result: make a decision or draw up a plan based on sources you can check.
       - name: Reliability, privacy and security
         topics:
           - Why AI makes mistakes, and how to verify an answer
@@ -254,7 +256,7 @@ course:
 
   formats:
     eyebrow: Formats and prices
-    title: Self-study, one-on-one or for your group.
+    title: Self-study, one-to-one or for your group.
     intro: Choose the format that suits you. One module usually takes one session, or about an hour and a half of self-study.
     vat-note: "Prices exclude 21% VAT. Including VAT: €35.09 per self-study module, €119.79 per session and €544.50 for the full programme."
     items:
@@ -270,27 +272,27 @@ course:
         cta: Order the workbook
         subject: AI for everyday life - self-study module 1
       - name: Personal session
-        tagline: One-on-one, online
+        tagline: One-to-one, online
         price: "€99"
         unit: per 1.5-hour session
         features:
-          - 1.5 hours one-on-one by video call, tailored to your questions and your device
+          - 1.5 hours one-to-one by video call, tailored to your questions and your device
           - You choose the modules and the number of sessions
           - "Full programme of five sessions: €450, a saving of €45"
           - The module 1 workbook is included
-          - On location in Flanders on request
+          - In-person sessions available in Flanders on request
           - Also available as a gift voucher
         cta: Book a session
         subject: AI for everyday life - personal session
       - name: Group session
-        tagline: For your group, on location
+        tagline: At your venue
         price: On request
         quote: true
         unit: quote tailored to your group
         features:
           - Presentation with live demonstrations, about 2 hours
-          - Participants practise on their own smartphone
-          - On location in Flanders
+          - Participants practise on their own smartphones
+          - At your venue in Flanders
           - In Dutch or English
         cta: Request a quote
         subject: AI for everyday life - group session quote
@@ -306,18 +308,18 @@ course:
       - question: How does self-study work?
         answer: You order by email and receive a payment request. After payment we send you the workbook as a PDF, together with the quick-reference card and the practice material. You work through the module on your own, on your own device. Module 1 is available now; the other modules will follow. If you would like guidance afterwards, you can book a personal session.
       - question: How does an online session work?
-        answer: By video call. You receive a link and a short checklist beforehand. During the session you share your screen, so we can follow along while you work on your own device. A session on location in Flanders is possible on request.
-      - question: In which language?
+        answer: By video call. You receive a link and a short checklist beforehand. During the session you share your screen, so we can follow along while you work on your own device. We can also come to you in Flanders on request.
+      - question: Which languages do you offer?
         answer: The sessions and the workbooks are available in Dutch or English, as you prefer.
       - question: Is it safe to use AI?
         answer: "Yes, provided you know its limits. One module is dedicated to this: which information you should not share, how to verify an answer and how to recognise fraudulent messages."
       - question: Can I cancel?
-        answer: Yes. You can cancel a session free of charge up to 14 days after booking. If a session has already taken place by then, you pay for that session only. If you do not complete the full programme, the sessions you followed are charged at the single-session price of €99. You can cancel a self-study workbook free of charge as long as we have not sent it. When you order, you ask us to deliver it immediately after payment and confirm that your right of withdrawal ends at that point.
+        answer: Yes. You can cancel a session free of charge up to 14 days after booking. If a session has already taken place by then, you pay for that session only. If you do not complete the full programme, the sessions you attended are charged at the single-session price of €99. You can cancel a self-study workbook free of charge as long as we have not sent it. When you order, you ask us to deliver it immediately after payment and confirm that your right of withdrawal ends at that point.
       - question: Can I give a session as a gift?
         answer: Yes. You can buy a gift voucher for one or more sessions. Send us an email; after payment you receive the voucher to print or forward.
 
   closing:
     eyebrow: Questions?
-    title: Not sure whether this suits you?
+    title: Is this course right for you?
     text: Tell us what you would like to use AI for. We will tell you honestly whether this course is the right fit, and in which format.
     subject: AI for everyday life - question

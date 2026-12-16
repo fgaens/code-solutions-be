@@ -4,30 +4,30 @@ layout: post
 lang: en
 translated: true
 post-image: "/assets/images/2026-11-30-energy/cover-en.png"
-description: "Same building, same cars, same solar panels. Since June, software decides when our cars charge, when the heat pump runs and when the battery steps in. Six months of measurements and a full-year projection."
+description: "Same building, same cars, same solar panels. Since June, software has decided when our cars charge, when the heat pump runs and when the battery steps in. Six months of measurements and a full-year projection."
 author: Frederick Gaens
 tags:
 - Automation
 - AI
 - Energy
 ---
-Friday 27 November, 18:00. The electric car pulls into the driveway and plugs in. Last year, that was the most expensive moment of the day: the charger started immediately at 11 kW, just as the cooker, the heat pump and half of Flanders were drawing power too. Grid demand: **13.1 kW** in a single quarter hour.
+Friday 27 November, 18:00. We pull into the driveway and plug in the car. Last year, that was the most expensive moment of the day: the charger started immediately at 11 kW, just as the cooker, the heat pump and half of Flanders were drawing power too. Grid demand: **13.1 kW** in a single quarter hour.
 
 This year, nothing happens at 18:00. The car waits. It charges overnight, never above 4 kW, in the cheapest quarter hours before its 07:30 departure. The home battery, which used to be empty by evening, now saves its charge for exactly that expensive evening peak.
 
-Same day, same car, same weather: **€9.03 instead of €11.52**. Do that every day for a year and the bill ends up almost a third lower.
+For the same car on the same day, in the same weather, we put the cost at **€9.03 instead of €11.52**. Over six months, the estimated saving came to 31%.
 
 {% include article-figure.html src="/assets/images/2026-11-30-energy/chart-day-en.webp" alt="Line chart of 27 November 2026. Top: quarter-hour electricity price, highest between 17:00 and 21:00. Bottom: grid demand. Without optimisation it peaks at 13.1 kW at 18:00, when the car starts charging; with optimisation it stays at or below 4 kW all day, with the car charging overnight." caption="One real Friday in November, replayed with and without optimisation. The car still gets its 12.8 kWh before 07:30, just at a different time and pace." %}
 
 ## No new hardware
 
-Our office is at home, and the energy installation was already in place: 7.6 kWp of solar panels, a 10 kWh home battery, an air-to-water heat pump, an 11 kW charging point for our two cars (a plug-in hybrid and a fully electric car) and a digital meter on a dynamic contract.
+We work from home and already had 7.6 kWp of solar panels, a 10 kWh home battery, an air-to-water heat pump, an 11 kW charging point for our two cars (a plug-in hybrid and a fully electric car) and a digital meter on a dynamic contract.
 
 Every one of those devices is sold as "smart". The trouble is that each is smart only about itself. The charger does not know the heat pump exists. The battery drains at night, when electricity is cheapest, and is empty by the time the evening peak arrives. And none of them takes the **capacity tariff** into account: the part of a Flemish electricity bill that is based on your highest quarter-hour peak each month.
 
 Meanwhile, prices change every quarter hour. Since October 2025 the day-ahead market has settled in 15-minute intervals, and on a dynamic contract the most expensive quarter hour of a day can easily cost twice as much as the cheapest. That is not a problem. It is an opportunity, as long as something is paying attention.
 
-## What we built: four layers
+## How the system works
 
 **1. Measure.** A CT measurement clamp on the incoming mains cable measures live consumption and injection and feeds it into Home Assistant. The inverter and battery are read over Modbus, the charger communicates over OCPP, and the heat pump has its own local interface. Two years of history were already in the database.
 
@@ -48,7 +48,7 @@ The plan is recalculated every 15 minutes with fresh measurements. If a cloud ro
 
 The same language model has a second job on the screen above: it turns each day's plan into a short, readable explanation. *Why did the battery charge at three in the morning?* The answer is on the dashboard. The model explains the plan; it does not make the decisions.
 
-## The numbers: six months measured
+## What we paid over six months
 
 You cannot measure what would have happened without optimisation, so we did the next best thing. We took our actual quarter-hour consumption and replayed it with the old behaviour (car charging on arrival, heat pump on its own thermostat, battery in standard mode) against the same prices and tariffs. That gives a fair "not optimised" reference. To do so, we reused the simulation engine we originally built for [SolarStash]({{ site.baseurl }}/projects/solarstash).
 
@@ -60,11 +60,11 @@ From June to November 2026:
 | What our model predicted with optimisation | €551 |
 | **What we actually paid** | **€573** |
 
-That is **€257 saved in six months, or 31%**. Reality came out 3.9% above the model. The gap comes down to forecast errors (a grey week in October that the model expected to be sunny), a cold spell and a few evenings when we overrode the plan because we needed the car earlier. We are comfortable with that: a model you can check against reality is a model you can trust.
+Our dashboard puts the saving at **€257 over six months, or 31%**. We paid 3.9% more than the model predicted. The gap comes down to forecast errors (a grey week in October that the model expected to be sunny), a cold spell and a few evenings when we overrode the plan because we needed the car earlier. Comparing the forecast with our bills lets us see where the model falls short.
 
 {% include article-figure.html src="/assets/images/2026-11-30-energy/chart-monthly-cost-en.webp" alt="Line chart of monthly electricity cost from June 2026 to May 2027. Measured optimised costs (June to November) closely follow the optimised projection and are well below the not-optimised projection. The gap widens in winter: €333 versus €240 in December." caption="Monthly cost including the capacity tariff. Solid line: measured. Dashed: projection with optimisation. Orange: projection without." %}
 
-## The projection: a full year
+## What we expect to save over a year
 
 Summer was the easy part: with plenty of sun, the panels and battery were already doing most of the work. The biggest gains come in winter, when the heat pump works hardest, the sun contributes little and evening prices peak. In December alone: €333 without optimisation, €240 with it.
 
@@ -76,9 +76,9 @@ Combining six measured months with six projected ones gives:
 
 {% include article-figure.html src="/assets/images/2026-11-30-energy/chart-cumulative-en.webp" alt="Cumulative electricity cost over twelve months. The not-optimised line ends at €2,154 and the optimised line ends at €1,479, a difference of €675." caption="Running total over twelve months. Measured up to today, projected after that." %}
 
-## The capacity tariff: the quiet winner
+## Why lower peaks saved us the most
 
-The largest single gain comes not from cheaper kilowatt-hours but from lower peaks. Without optimisation, our average monthly peak was **11.2 kW**, mostly because of the car. With optimisation it is **4.6 kW**, or 59% lower. That alone takes roughly €370 per year off the capacity tariff.
+Reducing peak demand saved us more than shifting consumption to cheaper times. Without optimisation, our average monthly peak was **11.2 kW**, mostly because of the car. With optimisation it is **4.6 kW**, or 59% lower. That alone takes roughly €370 per year off the capacity tariff.
 
 {% include article-figure.html src="/assets/images/2026-11-30-energy/chart-peaks-en.webp" alt="Bar chart of the highest quarter-hour grid demand per month. Without optimisation, peaks range from 7 to 14 kW. With optimisation they stay close to the 4 kW target, with autumn months around 6 kW." caption="Highest quarter-hour demand per month. The black line is our 4 kW target." %}
 
