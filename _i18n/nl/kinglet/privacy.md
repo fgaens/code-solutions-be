@@ -1,6 +1,6 @@
 Laatst bijgewerkt: 15 december 2026
 
-Kinglet is een opensource-mailclient van Code Solutions. De applicatie draait op je eigen computer. Er is geen Kinglet-server en geen Kinglet-account: Code Solutions verzamelt, ontvangt of bewaart geen gegevens van jou, en de applicatie bevat geen analytics of telemetrie.
+Kinglet is een opensource-mailclient van Code Solutions. De applicatie draait op je eigen computer. Je hebt geen Kinglet-account nodig. Code Solutions beheert geen centrale server voor Kinglet en verzamelt, ontvangt of bewaart geen gegevens van jou. De app bevat geen analytics of telemetrie.
 
 Dit beleid gaat over de applicatie Kinglet, niet over deze website.
 

@@ -7,21 +7,21 @@ description: Practical automation for your business and home, from connected wor
 image: "/assets/images/home-automation.jpeg"
 ---
 
-Good automation makes everyday life simpler. Whether you want to spend less time on repetitive work or make your home more comfortable, we connect the right tools and systems around your needs.
+Want to spend less time on paperwork or have the lights come on when you get home? We connect the apps or devices you already use.
 
-AI can be part of the solution, but it is not the starting point. We use straightforward rules for predictable tasks and consider AI where language or unstructured information makes it useful.
+A few simple rules are often enough for predictable tasks. AI can help when you need to make sense of emails or extract information from documents.
 
 ## Smarter business workflows
 
-Connect your existing applications so information reaches the right place without repeated copying and manual follow-up. Think of organising incoming requests, transferring data between tools, or preparing information for the next step in a process.
+We connect your applications so they can share information. An enquiry can go straight to the right colleague without anyone having to copy the details across.
 
-We look at the workflow as a whole, including exceptions and the moments when someone needs to review or approve an action.
+Together we work through the exceptions. What happens when a request is unusual? When does someone need to review or approve it?
 
 ## AI as a practical assistant
 
 AI can help extract information from documents, summarise incoming requests, prepare draft responses, or make approved internal knowledge easier to search.
 
-We define what information an assistant can access, how its output is checked, and when it should hand a task back to your team. The aim is useful support, not a system that makes unchecked decisions on your behalf.
+You decide what information the assistant can access. Together we agree how to check its work and when your team should take over.
 
 ## Connected homes
 
@@ -31,6 +31,6 @@ For access control and other sensitive actions, predictable behaviour and clear 
 
 ## Start small. Stay in control.
 
-We begin with a concrete need, choose a focused first step, and test it in the context where it will be used. Privacy, reliability, and manual control are part of the design from the start.
+We start with one task and test it in your home or business. From the outset, we plan for privacy, reliability and the option to take over manually.
 
 [Tell us what you would like to simplify](mailto:{{ site.email }})

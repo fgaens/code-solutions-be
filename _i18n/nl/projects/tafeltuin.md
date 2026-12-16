@@ -2,17 +2,17 @@
 
 Herhaling hoort bij het leren van de maaltafels, maar oefenen hoeft niet eentonig te zijn. Tafeltuin is een Nederlandstalige oefenapp die korte oefenrondes combineert met vriendelijke feedback en een tuin vol dieren om te verzamelen.
 
-Het ontwerp laat leerlingen zelf kiezen welke tafels ze oefenen en maakt de volgende stap duidelijk: een ronde instellen, een antwoord verbeteren of een nieuw dier ontdekken.
+Kinderen kiezen zelf welke tafels ze oefenen. Bij een fout antwoord moedigt de app hen aan om het opnieuw te proberen.
 
 ## Oefenen staat centraal
 
 - **Kies je uitdaging.** Selecteer de maaltafels, het aantal vragen en een tijdslimiet.
-- **Oefen op een prettige manier.** Antwoord met een toetsenbord of het grote cijfertoetsenbord op het scherm, met aanmoedigende feedback bij een fout antwoord.
-- **Bekijk je vooruitgang.** Bekijk het percentage juiste antwoorden, antwoordtijden en fouten; verken eerdere sessies en je voortgang per tafel.
+- **Vul je antwoord in.** Gebruik je toetsenbord of tik op de grote cijfers op het scherm.
+- **Volg je vooruitgang.** Kijk na welke vragen je juist had en hoe snel je antwoordde. Vergelijk je resultaten per ronde en per tafel.
 - **Laat je verzameling groeien.** Verdien dieren door rondes af te werken, juist te antwoorden, regelmatig te oefenen en vooruitgang te boeken.
 
 ## Bewust eenvoudig gehouden
 
-Tafeltuin gebruikt TypeScript, Vite en browser-API's, zonder accounts of backend. De voortgang blijft in de lokale browseropslag. Een service worker bewaart de productieversie van de app en het lokaal gehoste lettertype in de cache, zodat de app na een eerste geslaagde laadbeurt ook offline opnieuw te gebruiken is.
+Tafeltuin draait volledig in de browser, zonder account of backend. We gebruikten TypeScript, Vite en browser-API’s. De browser bewaart je voortgang op je toestel. Een service worker slaat de app en het lettertype lokaal op, zodat je na je eerste bezoek ook offline kan oefenen.
 
-Het vernieuwde ontwerp deelt de typografie en het kleurenpalet van Code Solutions, met behoud van Tafeltuins tuin, dieren en ruime aanraakvlakken. De screenshots tonen echte spelsituaties die via geautomatiseerde demonstratierondes zijn bereikt. Ze illustreren de werking van de software en doen geen uitspraak over bewezen leerresultaten.
+We stemden de kleuren en lettertypes af op de huisstijl van Code Solutions. De tuin, de dieren en de grote knoppen bleven behouden. De screenshots komen uit geautomatiseerde oefenrondes. Ze tonen hoe de app werkt en zeggen niets over de leerresultaten van kinderen.

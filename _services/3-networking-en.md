@@ -2,7 +2,7 @@
 title: Networking
 layout: page
 lang: en
-summary: Keep your home or business reliably connected. Careful network design, the right equipment, and hands-on installation from start to finish.
+summary: Get a reliable network at home or at work. We design it, choose the equipment and handle the installation.
 image: "/assets/images/networking.jpeg"
 ---
 
@@ -10,8 +10,8 @@ We design and install networks for homes and small businesses. The aim is a netw
 
 ## The right design and equipment
 
-We start from your situation: the building, the number of users and devices, and what the network is used for. On that basis we select equipment that matches your needs.
+We look at the layout of your building, how many people and devices need to connect and what you use the network for. Then we choose equipment to match.
 
 ## Installation and configuration
 
-We install and configure the equipment and integrate it with what you already have. You are supported from the choice of equipment to the final implementation, and you end up with a network that performs well and is properly secured.
+We install and configure the new equipment, connect it to your existing network and check that everything works together securely.

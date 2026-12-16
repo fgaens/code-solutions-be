@@ -33,7 +33,7 @@ navigation:
 services:
   consultancy:
     title: Consultancy
-    description: Als ervaren software consultant...
+    description: Samen met je team bouwen we nieuwe toepassingen, moderniseren we bestaande systemen en maken we software gebruiksvriendelijker.
   web:
     title: Website en webapplicaties
     description: We zijn gespecialiseerd in het ontwerpen...
@@ -47,41 +47,43 @@ services:
 home:
   eyebrow: Technologie met een menselijk gezicht
   title: Goede ideeën.
-  title_accent: Sterk gebouwd.
-  description: Van software op maat tot betrouwbare netwerken en slimme automatisering. We brengen ontwikkeling en design samen, zodat technologie voor jou werkt.
+  title_accent: Goed uitgewerkt.
+  description: We bouwen software op maat, leggen betrouwbare netwerken aan en automatiseren taken die je veel tijd kosten.
   primary_cta: Bespreek je project
   secondary_cta: Ontdek onze diensten
-  note: Jouw ideeën. Onze expertise. Rechtstreeks samenwerken.
+  note: Je werkt rechtstreeks samen met de mensen die je project uitwerken.
   visual_eyebrow: JOUW VOLGENDE PROJECT
-  visual_title: Gebouwd rond jou.
+  visual_title: Op jouw maat.
   visual_code: Ontwikkeling
   visual_design: Design
-  visual_status: Doordacht gebouwd, samen
+  visual_status: Samen uitgewerkt
   visual_connected: Beter verbonden
   visual_connected_note: Software. Mensen. Omgevingen.
   expertise: Verschillende disciplines. Eén samenhangende aanpak.
+  expertise_software: Software op maat
+  expertise_cloud: Cloudinfrastructuur
   expertise_design: Mensgericht design
   expertise_systems: Verbonden systemen
-  clients_title: Een selectie van onze klanten
+  clients_title: Enkele van onze klanten
   services_eyebrow: Wat we doen
-  services_title: De juiste expertise voor jouw volgende stap.
-  services_description: Iets nieuws bouwen, verbeteren wat er al is, of alles verbinden. We vertalen technische uitdagingen naar praktische oplossingen.
+  services_title: Waarmee kunnen we je helpen?
+  services_description: We bouwen iets nieuws, verbeteren je bestaande systemen of zorgen dat ze vlot samenwerken.
   service_details: Bekijk deze dienst
   approach_eyebrow: Hoe we werken
   approach_title: Complexe uitdagingen. Een heldere aanpak.
-  approach_description: Geen onnodige tussenstappen. Je werkt rechtstreeks met de mensen die jouw oplossing ontwerpen en bouwen, van het eerste gesprek tot de laatste details.
-  step_one_title: Eerst begrijpen
-  step_one_description: We luisteren, stellen vragen en leren je doelen kennen. De juiste oplossing begint bij het begrijpen van het echte probleem.
+  approach_description: Van het eerste gesprek tot de laatste details werk je rechtstreeks samen met de mensen die je software of netwerk ontwerpen en bouwen.
+  step_one_title: Eerst luisteren
+  step_one_description: We vragen hoe je werkt, waar je tegenaan loopt en wat je graag anders zou zien.
   step_two_title: Doordacht ontwerpen
-  step_two_description: Sterke architectuur en doordacht design, samen. We kiezen technologie die bij jouw behoeften past, niet andersom.
+  step_two_description: We bekijken hoe het systeem moet werken en wie ermee aan de slag gaat. Op basis daarvan kiezen we de technologie.
   step_three_title: Samen bouwen
-  step_three_description: Open communicatie, praktische ontwikkeling en ruimte voor feedback. Je blijft betrokken terwijl jouw idee vorm krijgt.
+  step_three_description: We laten je tussendoor zien wat al werkt. Zo kan je het zelf uitproberen en aangeven wat er nog anders moet.
   work_eyebrow: Ons werk
-  work_title: Doordachte software. Werkende voorbeelden.
+  work_title: Dit hebben we al gebouwd.
   work_cta: Ontdek onze projecten
   contact_eyebrow: Contact
   contact_title: Wat wil jij bouwen?
-  contact_description: Een nieuw idee, een technische uitdaging of een systeem dat beter kan. Vertel ons wat je voor ogen hebt.
+  contact_description: Heb je een idee voor een project of kan een bestaand systeem beter? Vertel ons wat je voor ogen hebt.
   footer_note: Doordachte technologie. Persoonlijke samenwerking.
 
 demos:
@@ -92,27 +94,27 @@ demos:
   loading: Demo wordt geladen…
   open: Openen in een nieuw tabblad
   case: Lees meer over dit project
-  disclaimer: De demo's gebruiken synthetische demonstratiedata en fictieve accounts. Ze tonen hoe de software zich gedraagt, niet echte klantresultaten.
+  disclaimer: In de demo’s werk je met fictieve accounts en gesimuleerde gegevens. De resultaten dienen als voorbeeld en zeggen niets over wat klanten in de praktijk behalen.
   solarstash:
     tagline: Energieanalyse
-    summary: Simuleer een thuisbatterij op een volledig jaar kwartierdata en zie of de investering standhoudt.
-    point_one: Verschuif capaciteit, batterijprijs en tarieven en zie besparing, terugverdientijd en netto contante waarde meebewegen.
-    point_two: Alle 35.040 intervallen worden in je browser doorgerekend, interval per interval, inclusief rendement en vermogenslimiet.
-    point_three: De waardecurve laat zien waar een batterij zichzelf niet meer terugverdient, in plaats van er hoe dan ook een aan te raden.
+    summary: Verdien je een thuisbatterij terug? Reken het zelf uit met de kwartiergegevens van een volledig jaar.
+    point_one: Pas de capaciteit, de aankoopprijs of het stroomtarief aan en bekijk wat dat doet met de besparing, de terugverdientijd en de netto contante waarde.
+    point_two: Je browser rekent alle 35.040 kwartieren door en houdt rekening met het rendement en het maximumvermogen van de batterij.
+    point_three: De grafiek toont bij welke capaciteit je de investering terugverdient. Soms loont geen enkele batterij de moeite.
     frame: SolarStash batterijanalyse-demo
   buurhuur:
     tagline: Buurtplatform
-    summary: Doorzoek het buurtaanbod en volg een huuraanvraag door de hele flow, vanuit beide kanten.
+    summary: Ontdek wat je in de buurt kan huren en volg een aanvraag als huurder én als verhuurder.
     point_one: Zoek en filter het aanbod en wissel tussen raster- en lijstweergave.
-    point_two: Vraag een item aan bij een buur en accepteer of weiger de aanvragen die voor jouw spullen binnenkomen.
-    point_three: Pauzeer een item om het uit het aanbod te halen, of plaats er een nieuw bij.
+    point_two: Stuur een huuraanvraag naar een buur. Als verhuurder kan je aanvragen aanvaarden of weigeren.
+    point_three: Haal een advertentie tijdelijk uit het aanbod of plaats een nieuwe.
     frame: BuurHuur verhuurplatform-demo
   tafeltuin:
     tagline: Spelend leren
-    summary: Kies je tafels, speel een oefenronde en laat de dierentuin groeien die het beloont.
-    point_one: Stel tafels, rondelengte en tijdslimiet in en antwoord met het toetsenbord of het cijferpaneel.
-    point_two: Elk antwoord telt mee voor je score, je antwoordtijd en je voortgang per tafel.
-    point_three: Groeipunten ontgrendelen dieren, dezelfde beloningslus die kinderen doet terugkomen.
+    summary: Kies een maaltafel, speel een oefenronde en verdien dieren voor je tuin.
+    point_one: Kies de maaltafels, het aantal vragen en de tijdslimiet. Antwoord met je toetsenbord of het cijferpaneel op het scherm.
+    point_two: Bekijk hoe snel en hoe vaak je juist antwoordt en volg je vooruitgang per tafel.
+    point_three: Verzamel groeipunten om nieuwe dieren vrij te spelen.
     frame: Tafeltuin maaltafels-demo
 
 projects:
@@ -120,44 +122,44 @@ projects:
   demo_note: Draait in je browser met demonstratiedata, zonder account.
   kinglet:
     category: Mailprogramma
-    description: Een AI-native mailprogramma waarin Claude en Codex via MCP-tools je mails sorteren en doorzoeken én antwoorden opstellen. Jij houdt de touwtjes in handen.
+    description: Met Kinglet kunnen Claude Code en Codex je mailbox doorzoeken, mails sorteren en antwoorden opstellen. Jij beslist welke wijzigingen je goedkeurt.
     post-image-alt: De inbox van Kinglet met door AI gelabelde mails (To do, Needs reply, Updates, Promotions). Ernaast staat een geopende mail met links naar werkitems in GitHub, GitLab, Jira en Linear, plus voorgestelde acties voor de assistent.
     post-image-caption: De echte interface van Kinglet met een demomailbox. Alle afzenders, mails en werkitems zijn fictief.
     screenshot_alt: "In het assistentpaneel van Kinglet stelt Claude twee meerkeuzevragen voordat hij een antwoord op een lunchuitnodiging opstelt: welke toon het antwoord moet hebben en of donderdag om 12.30 uur past."
     screenshot_caption: Voordat de assistent een antwoord opstelt, vraagt hij welke toon je wilt en of het voorgestelde uur past. Fictieve demomailbox.
   energiecockpit:
     category: Energiebeheer
-    description: Ons eigen energiebeheersysteem op kantoor. Automatisatie en AI plannen laadpaal, warmtepomp en batterij elk kwartier en verlagen zo de stroomfactuur met 31%.
+    description: Door onze laadpaal, warmtepomp en thuisbatterij op elkaar af te stemmen, bespaarden we in zes maanden 31% op de stroomfactuur van ons thuiskantoor.
     post-image-alt: Dashboard van de Energiecockpit met de verwachte kost van vandaag tegenover de kost zonder sturing, een piek van 4 kW, zonneproductie, batterijniveau, een grafiek met kwartierprijzen en de geplande netafname, planningen per toestel en een door AI geschreven uitleg.
     post-image-caption: Het scherm "Vandaag" van de Energiecockpit op 27 november 2026. De planning toont wanneer elk toestel draait, en de AI-samenvatting legt uit waarom.
     screenshot_alt: Jaaroverzicht van de Energiecockpit met de besparing sinds juni, de verwachte jaarbesparing, de gemiddelde maandpiek, de nauwkeurigheid van het model, een grafiek van de kost per maand en een tabel die gemeten maanden met het model vergelijkt.
-    screenshot_caption: Het jaaroverzicht vergelijkt de gemeten maanden (juni tot november 2026) met het model en met een referentie zonder sturing die ons eigen verbruik opnieuw doorrekent met het oude gedrag van de toestellen.
+    screenshot_caption: Het dashboard vergelijkt onze facturen van juni tot november 2026 met twee ramingen. De ene gaat uit van de nieuwe planning, de andere van hoe we onze toestellen vroeger gebruikten.
   solarstash:
     category: Energieanalyse
-    description: Van elektriciteitsverbruiksgegevens naar heldere investeringsscenario's voor batterijen en zonnepanelen.
+    description: Ontdek aan de hand van je eigen verbruik of een thuisbatterij of zonnepanelen de investering waard zijn.
     post-image-alt: Batterijanalyse in SolarStash met geraamde besparingen, terugverdientijd, negatieve netto contante waarde en vergelijkingen van energiestromen.
     post-image-caption: Een werkende batterijsimulatie met synthetische huishoudgegevens. Dit zijn gemodelleerde resultaten, geen gemeten besparingen bij klanten of gegarandeerde rendementen.
     screenshot_alt: Optimalisatie van de batterijcapaciteit in SolarStash, met een curve van de netto contante waarde die voor alle geteste capaciteiten onder nul blijft.
-    screenshot_caption: De optimalisatieweergave maakt een onrendabel scenario expliciet, in plaats van ongeacht het resultaat een batterij aan te bevelen. Synthetische demonstratiegegevens en aannames.
+    screenshot_caption: Met deze gesimuleerde gegevens en aannames verdienen we geen van de geteste batterijen terug.
   buurhuur:
     category: Buurtplatform
-    description: Een MVP van een verhuurplatform voor de buurt dat een catalogus verbindt met beheertools voor eigenaars en huuraanvragen.
+    description: Een prototype waarmee buren spullen te huur aanbieden, dagprijzen vergelijken en huuraanvragen beheren.
     post-image-alt: Verhuurcatalogus van BuurHuur met zoekfunctie, categorieën, dagprijzen en geïllustreerde demospullen, waaronder een boormachine, tent en projector.
     post-image-caption: De echte catalogusinterface met fictieve accounts en speciaal gemaakte demo-illustraties, geen echte huuraanbiedingen of productfoto's.
     screenshot_alt: Aanvragenbeheer in BuurHuur met uitgaande huuraanvragen en inkomende aanvragen met de statussen aanvaard, geannuleerd, geweigerd en in afwachting.
     screenshot_caption: Inkomende en uitgaande huuraanvragen aangemaakt via de applicatie met fictieve accounts. Openstaande aanvragen kunnen door de eigenaar worden aanvaard of geweigerd.
   tafeltuin:
     category: Spelenderwijs leren
-    description: Maaltafels oefenen met aanmoedigende feedback, dieren om te verzamelen als beloning en voortgang die in de browser wordt opgeslagen.
+    description: Kinderen oefenen hun maaltafels en verdienen dieren voor hun tuin. De browser houdt hun vooruitgang bij.
     post-image-alt: Oefeninstellingen van Tafeltuin met selecteerbare maaltafels, een kleurrijke tuin met dieren en de volgende vrij te spelen beloning.
     post-image-caption: Het echte Nederlandstalige oefenscherm na geautomatiseerde demorondes. Er wordt geen oefengeschiedenis van een echte leerling getoond.
     screenshot_alt: Het scherm na een voltooide ronde in Tafeltuin met beantwoorde vragen, het percentage juiste antwoorden, antwoordtijd, groeipunten en drie nieuw verdiende dieren.
-    screenshot_caption: Beloningen verdiend door demonstratierondes af te werken. De getoonde scores en antwoordtijden zijn synthetische voorbeelden, geen bewijs van leerresultaten.
+    screenshot_caption: Deze dieren speelden we vrij tijdens demorondes. De scores en antwoordtijden zijn fictief en zeggen niets over de leerresultaten van kinderen.
 
 kinglet:
   privacy:
     title: Privacybeleid van Kinglet
-    description: Kinglet draait op je eigen computer. Er is geen server, geen account en geen telemetrie, en je Google-gegevens dienen alleen om je eigen mail te lezen, te versturen en te ordenen.
+    description: Kinglet draait op je eigen computer. Je hebt geen Kinglet-account nodig. Kinglet gebruikt geen centrale server, verzamelt geen telemetrie en gebruikt je Google-gegevens alleen om je eigen mail te lezen, te versturen en te ordenen.
 
 course:
   description: "Praktische AI-opleiding zonder vakjargon: teksten en documenten, onderzoek en planning, veilig werken en autonome agents. Als zelfstudie, één op één online of voor je groep, in het Nederlands of het Engels."
@@ -165,7 +167,7 @@ course:
     eyebrow: Praktische AI-opleiding
     title: AI voor elke dag
     subtitle: Van je eerste vraag tot een agent die zelfstandig taken uitvoert
-    lead: Praktijkgerichte opleiding in ChatGPT, Claude, Gemini en Copilot, als zelfstudie, één op één online of voor je groep. Je leert AI toepassen op je eigen werk en administratie, de resultaten kritisch beoordelen en terugkerende taken overdragen aan een agent.
+    lead: Breng een taak mee die je vaak doet, zoals een mail schrijven of offertes vergelijken. Je leert werken met ChatGPT, Claude, Gemini en Copilot, hun antwoorden nakijken en een agent instellen voor terugkerende taken.
     cta-formats: Bekijk formules en prijzen
     cta-programme: Bekijk het programma
 
@@ -173,10 +175,10 @@ course:
     eyebrow: Herkenbaar?
     title: AI is overal beschikbaar. Er goed mee werken vraagt oefening.
     items:
-      - Je hebt ChatGPT uitgetest, kreeg een te algemeen antwoord en hebt het daarna niet meer geprobeerd.
-      - Mensen in je omgeving gebruiken AI dagelijks, en je weet niet goed waar het voor jou een meerwaarde heeft.
+      - Je probeerde ChatGPT eens, maar het antwoord was zo vaag dat je het daarbij liet.
+      - Mensen om je heen gebruiken elke dag AI, maar je vraagt je af wat je er zelf aan hebt.
       - Je weet niet op welke antwoorden je kan vertrouwen, of welke informatie je veilig kan delen.
-      - Er wordt veel over AI-agents gesproken, maar het is onduidelijk wat ze voor jou kunnen overnemen.
+      - Je hoort veel over AI-agents, maar wat kunnen ze nu precies van je overnemen?
 
   path:
     eyebrow: Zo werkt het
@@ -184,20 +186,20 @@ course:
     intro: Je werkt met je eigen vragen, op je eigen toestel.
     steps:
       - name: Beginnen
-        tagline: Stel je vraag doeltreffend
+        tagline: Stel een duidelijke vraag
         text: Je stelt een assistent in op je smartphone of computer en leert een vraag zo formuleren dat het eerste antwoord bruikbaar is.
       - name: Gebruiken
-        tagline: Pas AI toe op echt werk
+        tagline: Gebruik AI in je dagelijkse werk
         text: Je gebruikt AI om e-mails en rapporten op te stellen, lange documenten samen te vatten, vergaderingen voor te bereiden en opties te vergelijken. Je leert de resultaten controleren en vertrouwelijke informatie beschermen.
       - name: Uit handen geven
-        tagline: Laat het zelfstandig lopen
+        tagline: Laat een agent een taak uitvoeren
         text: Je richt een agent in die een terugkerende taak zelfstandig uitvoert, binnen de grenzen die jij bepaalt.
 
   audience:
     eyebrow: Voor wie
     title: Voor wie AI goed wil gebruiken.
     items:
-      - name: Nieuw met AI
+      - name: Wie voor het eerst AI gebruikt
         icon: home
         text: Je gebruikt e-mail en internet op een smartphone of computer. Technische voorkennis is niet nodig.
       - name: Zelfstandigen en professionals
@@ -210,10 +212,10 @@ course:
   programme:
     eyebrow: Programma
     title: Vijf modules. Kies wat je nodig hebt.
-    intro: Elke module eindigt met een concrete vaardigheid. Je volgt de modules die voor jou relevant zijn, op je eigen tempo.
+    intro: In elke module leer je iets wat je meteen kan gebruiken. Kies de modules die je nodig hebt en volg ze op je eigen tempo.
     module-label: Module
     result-label: "Na deze module kan je:"
-    tools: We vergelijken ChatGPT, Claude, Gemini en Copilot naast elkaar. De gratis versies volstaan voor de eerste vier modules; voor de module over agents is doorgaans een betalend abonnement nodig.
+    tools: We vergelijken ChatGPT, Claude, Gemini en Copilot. De gratis versies volstaan voor de eerste vier modules; voor de module over agents is doorgaans een betaald abonnement nodig.
     modules:
       - name: Aan de slag
         topics:
@@ -262,7 +264,7 @@ course:
         price: "€ 29"
         unit: per module
         features:
-          - Werkboek als pdf, met uitleg stap voor stap, schermafbeeldingen en oefeningen op je eigen toestel
+          - Werkboek in pdf-formaat met stapsgewijze uitleg, schermafbeeldingen en oefeningen op je eigen toestel
           - Snelkaart van één pagina en oefenmateriaal inbegrepen
           - Je ontvangt alles per e-mail, na betaling
           - "Nu beschikbaar: module 1, Aan de slag. De andere modules volgen"
@@ -277,7 +279,7 @@ course:
           - Je kiest zelf de modules en het aantal sessies
           - "Volledig programma van vijf sessies: € 450, € 45 voordeliger"
           - Het werkboek van module 1 is inbegrepen
-          - Op locatie in Vlaanderen kan op aanvraag
+          - Op aanvraag komen we bij je langs in Vlaanderen
           - Ook beschikbaar als cadeaubon
         cta: Boek een sessie
         subject: AI voor elke dag - persoonlijke sessie
@@ -301,22 +303,22 @@ course:
       - question: Heb ik technische kennis nodig?
         answer: Nee. Als je een e-mail kan versturen en iets kan opzoeken op het internet, kan je elke module volgen, ook die over agents.
       - question: Wat heb ik nodig?
-        answer: Een smartphone, tablet of computer met internetverbinding. Voor een online sessie gebruik je bij voorkeur een computer met camera en microfoon. De gratis versies van de assistenten volstaan om te starten, en we tonen hoe je ze instelt. Voor de module over agents is doorgaans een betalend abonnement nodig.
+        answer: Een smartphone, tablet of computer met internetverbinding. Voor een online sessie gebruik je bij voorkeur een computer met camera en microfoon. De gratis versies van de assistenten volstaan om te starten, en we tonen hoe je ze instelt. Voor de module over agents is doorgaans een betaald abonnement nodig.
       - question: Hoe werkt zelfstudie?
         answer: Je bestelt per e-mail en ontvangt een betaalverzoek. Na betaling sturen we je het werkboek als pdf, samen met de snelkaart en het oefenmateriaal. Je doorloopt de module zelfstandig, op je eigen toestel. Module 1 is nu beschikbaar; de andere modules volgen. Wil je daarna toch begeleiding, dan kan je een persoonlijke sessie boeken.
       - question: Hoe verloopt een online sessie?
-        answer: Via een videogesprek. Je ontvangt vooraf een link en een korte checklist. Tijdens de sessie deel je je scherm, zodat we meekijken terwijl je op je eigen toestel werkt. Een sessie op locatie in Vlaanderen kan op aanvraag.
-      - question: In welke taal?
+        answer: Via een videogesprek. Je ontvangt vooraf een link en een korte checklist. Tijdens de sessie deel je je scherm, zodat we meekijken terwijl je op je eigen toestel werkt. Op aanvraag komen we ook bij je langs in Vlaanderen.
+      - question: In welke talen kan ik de opleiding volgen?
         answer: De sessies en de werkboeken zijn er in het Nederlands of het Engels, naar jouw voorkeur.
       - question: Is het veilig om AI te gebruiken?
         answer: "Ja, op voorwaarde dat je de grenzen kent. Eén module is hieraan gewijd: welke informatie je beter niet deelt, hoe je een antwoord controleert en hoe je frauduleuze berichten herkent."
       - question: Kan ik annuleren?
-        answer: Ja. Een sessie kan je kosteloos annuleren tot 14 dagen na je boeking. Heeft er dan al een sessie plaatsgevonden, dan betaal je alleen die sessie. Werk je het volledige programma niet af, dan betaal je de gevolgde sessies aan de prijs van een losse sessie, € 99. Een werkboek voor zelfstudie kan je kosteloos annuleren zolang we het niet verstuurd hebben. Bij je bestelling vraag je ons het meteen na betaling te bezorgen en bevestig je dat je herroepingsrecht daarmee vervalt.
+        answer: Ja. Een sessie kan je kosteloos annuleren tot 14 dagen na je boeking. Heeft er dan al een sessie plaatsgevonden, dan betaal je alleen die sessie. Werk je het volledige programma niet af, dan betaal je de gevolgde sessies tegen het tarief van een losse sessie, € 99. Een werkboek voor zelfstudie kan je kosteloos annuleren zolang we het niet verstuurd hebben. Bij je bestelling vraag je ons het meteen na betaling te bezorgen en bevestig je dat je herroepingsrecht daarmee vervalt.
       - question: Kan ik een sessie cadeau geven?
         answer: Ja. Je kan een cadeaubon kopen voor één of meerdere sessies. Stuur ons een e-mail; na betaling ontvang je de bon, die je kan afdrukken of doorsturen.
 
   closing:
     eyebrow: Vragen?
-    title: Twijfel je of dit bij je past?
+    title: Is deze opleiding iets voor jou?
     text: Vertel ons waarvoor je AI wil inzetten. We zeggen je eerlijk of deze opleiding daarvoor geschikt is, en in welke vorm.
     subject: AI voor elke dag - vraag

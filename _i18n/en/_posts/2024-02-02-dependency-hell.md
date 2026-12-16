@@ -11,7 +11,7 @@ tags:
 - Evergreen
 ---
 
-Keeping dependencies up to date is one of the more important routines in software development. Updates patch vulnerabilities, improve performance and give access to new features, and they keep your code compatible with the libraries around it.
+Updating dependencies is a routine part of maintaining software. New releases fix bugs, patch vulnerabilities and improve performance. They also help keep the libraries in your project compatible with one another.
 
 Doing this by hand across many repositories is another matter. Tracking new versions, checking compatibility and applying updates takes time, and the effort grows with every repository you add. This post shows how to automate most of that work with two tools: Dependabot and Evergreen.
 
@@ -69,7 +69,7 @@ The configuration above is a minimal example. Both Dependabot and Evergreen offe
 
 ## Demo and resources
 
-A working example of this setup is available in our demo repository. The links below lead to the repository and the documentation.
+You can see the workflow in action in our demo repository.
 
 ### Links
 

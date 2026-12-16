@@ -1,20 +1,20 @@
 ## Handige spullen, dichter bij huis
 
-Een boormachine voor een weekendklus, een tent voor een korte uitstap of een projector voor een avond met vrienden: heel wat handige spullen staan het grootste deel van de tijd ongebruikt opzij.
+Hoe vaak heb je een boormachine, een tent of een projector nodig? De kans is groot dat iemand in je buurt er eentje heeft liggen.
 
-BuurHuur verkent een eenvoudig alternatief voor alles zelf kopen. Deze Nederlandstalige MVP van een verhuurplatform laat mensen spullen aanbieden en huuraanvragen beheren via een overzichtelijke interface.
+Met BuurHuur kunnen buren spullen van elkaar huren. In dit Nederlandstalige prototype kan je zelf spullen te huur aanbieden en alle aanvragen op één plek opvolgen.
 
 ## Meer dan een catalogus
 
-- **Vind wat je zoekt.** Blader door kaarten of een compacte lijst, zoek op titel, filter op categorie en vergelijk dagprijzen.
-- **Beheer je aanbod.** Maak advertenties aan en pas ze aan, upload afbeeldingen en pauzeer of heractiveer je aanbod wanneer de omstandigheden veranderen.
+- **Vind wat je zoekt.** Bekijk het aanbod in een raster of een lijst, zoek op titel, filter op categorie en vergelijk dagprijzen.
+- **Beheer je aanbod.** Maak advertenties aan en pas ze aan, upload afbeeldingen en haal je advertentie tijdelijk offline als je het materiaal zelf nodig hebt.
 - **Houd aanvragen overzichtelijk.** Vraag een huurperiode aan, voeg een bericht toe en volg inkomende en uitgaande aanvragen. Eigenaars kunnen aanvragen aanvaarden of weigeren; huurders kunnen openstaande aanvragen annuleren.
-- **Meld je aan zonder wachtwoord.** Een eenmalig bruikbare link per e-mail meldt de gebruiker aan.
+- **Meld je aan zonder wachtwoord.** Klik op de link die je per mail ontvangt. Je kan die maar één keer gebruiken.
 
-De nadruk ligt op een eenvoudig aanvraagproces. Betaling en overdracht gebeuren buiten het platform; deze versie is geen volledig systeem voor betalingen of beschikbaarheidsbeheer.
+De eigenaar kijkt zelf na of het materiaal beschikbaar is. Huurder en verhuurder spreken onderling af hoe ze de betaling en de ophaling regelen.
 
 ## Een samenhangende Java-applicatie
 
 De applicatie combineert de server-side gebruikersinterface van Vaadin met Spring Boot, Spring Security en PostgreSQL. Gedeelde services verbinden de catalogus, controles op eigenaarschap en aanvraagstatussen, terwijl Liquibase het databaseschema beheert.
 
-Het vernieuwde lichte thema houdt navigatie, categorie-indeling en statusindicatoren consistent op desktop en mobiel. De demonstratie in dit portfolio gebruikt fictieve accounts, speciaal gemaakte illustraties van spullen en aanvragen die via de echte applicatie zijn ingevoerd, geen statisch interfaceontwerp.
+De indeling, categorieën en statussen zijn dezelfde op een computer en een smartphone. Voor de demo maakten we in de app zelf aanvragen aan met fictieve accounts en speciaal getekende illustraties.

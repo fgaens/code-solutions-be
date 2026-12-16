@@ -1,16 +1,16 @@
-## Betere vragen voor een grotere investering
+## Verdien je een thuisbatterij terug?
 
-Is een thuisbatterij financieel zinvol? Hoeveel overtollige zonnestroom kan ze opslaan, en welke capaciteit past bij een bepaald huishouden? Jaarlijkse elektriciteitstotalen alleen volstaan niet om die vragen te beantwoorden.
+Hoeveel van je overtollige zonnestroom kan je opslaan? Hoe groot moet je batterij dan zijn? Dat kan je uit je jaarverbruik alleen niet afleiden.
 
-SolarStash is een prototype dat Vlaamse huishoudens ondersteunt bij die afweging. Het zet elektriciteitsgegevens per kwartier om in interactieve scenario's en brengt technische energiemodellering samen met begrijpelijke vergelijkingen van kosten en opbrengsten.
+We bouwden SolarStash om Vlaamse gezinnen te helpen hun opties te vergelijken. Het prototype gebruikt je kwartiergegevens om per scenario de kosten en de besparingen te ramen.
 
 ## Van metergegevens naar een bruikbare vergelijking
 
 - **Importeren en verkennen.** Lees CSV-exports van Fluvius in, spoor ontbrekende gegevens op en bekijk hoe netafname en injectie van zonnestroom doorheen de tijd veranderen.
 - **Scenario's vergelijken.** Modelleer het gedrag van een batterij, energieverliezen, vermogenslimieten, tariefstructuren en de effecten van het capaciteitstarief.
-- **Afwegingen begrijpen.** Vergelijk geraamde besparingen, terugverdientijd, netto contante waarde en verschillende batterijcapaciteiten. Analyses van extra zonnepanelen en van de combinatie batterij en zonnepanelen bouwen voort op dezelfde werkwijze.
+- **Afwegingen begrijpen.** Vergelijk geraamde besparingen, terugverdientijd, netto contante waarde en verschillende batterijcapaciteiten. Je kan ook uitrekenen wat extra zonnepanelen opleveren, met of zonder batterij.
 
-De interface houdt invoer, aannames en resultaten dicht bij elkaar. Een negatief investeringsresultaat hoort bij het antwoord en wordt niet verborgen.
+Je ziet de aannames naast de resultaten. Ook als je geen enkele van de geteste batterijen terugverdient, zie je dat meteen.
 
 ## De techniek achter de interface
 
