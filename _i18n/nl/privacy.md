@@ -1,6 +1,6 @@
 Laatst bijgewerkt: 27 december 2026
 
-Dit beleid gaat over de website www.codesolutions.be. Code Solutions is verantwoordelijk voor de verwerking van je gegevens. Vragen? Mail naar [info@codesolutions.be](mailto:info@codesolutions.be).
+Dit beleid gaat over de website www.codesolutions.be. Code Solutions ({{ site.company-address }}, ondernemingsnummer {{ site.company-number }}) is verantwoordelijk voor de verwerking van je gegevens. Vragen? Mail naar [info@codesolutions.be](mailto:info@codesolutions.be).
 
 ## Als je contact opneemt
 

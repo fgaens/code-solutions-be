@@ -30,7 +30,11 @@ github_username-2: Mi3k3
 cloudflare-analytics-token: e0bd4820c38342a68fe891134f57eb46
 
 # Contact form Worker (workers/contact)
-contact-form-endpoint:
+contact-form-endpoint: https://contact.codesolutions.be/
+
+# Company details
+company-number: 0774.894.495
+company-address: Plankenbergstraat 38, 3740 Munsterbilzen
 
 # Disqus
 disqus-shortname: thedevslot

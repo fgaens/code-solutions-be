@@ -12,5 +12,5 @@
 
 ## 3. Release
 
-- [ ] 3.1 Set up DMARC, Email Sending, and the destination address, and deploy the Worker as described in `workers/contact/README.md`.
+- [x] 3.1 Set up DMARC, Email Sending, and the destination address, and deploy the Worker as described in `workers/contact/README.md`.
 - [ ] 3.2 Set `contact-form-endpoint` and verify a real submission arrives.

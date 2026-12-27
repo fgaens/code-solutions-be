@@ -1,6 +1,6 @@
 Last updated: 27 December 2026
 
-This policy covers the website www.codesolutions.be. Code Solutions is responsible for processing your data. Questions? Email [info@codesolutions.be](mailto:info@codesolutions.be).
+This policy covers the website www.codesolutions.be. Code Solutions ({{ site.company-address }}, Belgium, company number {{ site.company-number }}) is responsible for processing your data. Questions? Email [info@codesolutions.be](mailto:info@codesolutions.be).
 
 ## When you contact us
 

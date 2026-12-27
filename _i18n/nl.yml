@@ -11,6 +11,7 @@ global:
   projects: Projecten
   ai-course: AI-cursus
   privacy: Privacy
+  company_number: Ondernemingsnummer
 
   read-more: Lees meer
   send-mail: Stuur ons een e-mail
