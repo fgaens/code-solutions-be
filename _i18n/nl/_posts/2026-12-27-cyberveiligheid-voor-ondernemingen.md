@@ -26,7 +26,7 @@ Neem je laatste afgeronde project als steekproef. Controleer de accounts, gedeel
 
 ## Wat kost één dag digitale stilstand?
 
-Stel dat zes medewerkers acht uur lang geen orders kunnen verwerken. Aan een veronderstelde loonkost van 40 euro per uur gaat het om **1.920 euro aan betaalde werktijd**. Eventuele herstelkosten en gemiste bestellingen komen daar nog bij. Kunnen medewerkers tijdelijk ander werk doen, dan valt de impact lager uit.
+Eén dag kan je misschien nog opvangen. Kunnen je medewerkers enkele dagen niet werken, dan loop je bestellingen mis, blijft de facturatie liggen en wachten klanten op antwoord. Tel daar de herstelkosten bij en het bedrag kan snel oplopen.
 
 Bepaal welke toepassing als eerste weer beschikbaar moet zijn. Spreek een maximale hersteltijd af en laat je IT-partner met een hersteltest aantonen of die haalbaar is.
 
