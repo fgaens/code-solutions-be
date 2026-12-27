@@ -1,0 +1,17 @@
+{% if site.contact-form-endpoint and site.contact-form-endpoint != '' %}
+<form class="contact-form" id="contact-form" action="{{ site.contact-form-endpoint | escape }}" method="post" data-contact-form data-sending="{% t contact_form.sending %}" data-success="{% t contact_form.success %}" data-error="{% t contact_form.error %}" data-rate="{% t contact_form.rate %}" hidden>
+    <div class="form-row">
+        <label class="form-field"><span>{% t contact_form.name %}</span><input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+        <label class="form-field"><span>{% t contact_form.company %}</span><input name="company" type="text" autocomplete="organization" maxlength="150"></label>
+    </div>
+    <div class="form-row">
+        <label class="form-field"><span>{% t contact_form.email %}</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label class="form-field"><span>{% t contact_form.phone %}</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+    </div>
+    <label class="form-field"><span>{% t contact_form.message %}</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+    <div class="form-trap" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <p class="form-note">{% t contact_form.privacy %} <a href="{{ site.baseurl }}/privacy.html">{% t contact_form.privacy_link %}</a>.</p>
+    <button class="action-link" type="submit">{% t contact_form.submit %}{% include icon.html name='arrow' %}</button>
+    <p class="form-status" role="status" tabindex="-1"></p>
+</form>
+{% endif %}

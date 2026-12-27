@@ -10,6 +10,7 @@ global:
   blog: Blog
   projects: Projecten
   ai-course: AI-cursus
+  privacy: Privacy
 
   read-more: Lees meer
   send-mail: Stuur ons een e-mail
@@ -85,6 +86,24 @@ home:
   contact_title: Wat wil jij bouwen?
   contact_description: Heb je een idee voor een project of kan een bestaand systeem beter? Vertel ons wat je voor ogen hebt.
   footer_note: Doordachte technologie. Persoonlijke samenwerking.
+
+contact_form:
+  name: Naam
+  company: Bedrijf (optioneel)
+  email: E-mail
+  phone: Telefoon (optioneel)
+  message: Waarmee kunnen we je helpen?
+  privacy: We gebruiken je gegevens alleen om je te antwoorden. Lees ons
+  privacy_link: privacybeleid
+  submit: Verstuur je bericht
+  sending: Je bericht wordt verstuurd.
+  success: Bedankt, je bericht is verstuurd. We nemen snel contact met je op.
+  error: Je bericht is niet verstuurd. Probeer het opnieuw of mail naar info@codesolutions.be.
+  rate: Je hebt net al enkele berichten verstuurd. Probeer het over een minuut opnieuw.
+
+privacy:
+  title: Privacybeleid
+  description: Welke gegevens Code Solutions verwerkt als je deze website bezoekt of contact opneemt.
 
 demos:
   eyebrow: Interactieve demo's

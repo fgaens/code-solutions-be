@@ -55,6 +55,49 @@ if (window.location.pathname === `${root}/` &&
     window.location.replace(`${root}/nl/${window.location.hash}`);
 }
 
+const contactForm = document.querySelector('[data-contact-form]');
+
+if (contactForm) {
+    const button = contactForm.querySelector('button[type="submit"]');
+    const status = contactForm.querySelector('.form-status');
+    const query = new URLSearchParams(window.location.search);
+    const source = ['utm_source', 'utm_campaign', 'utm_content']
+        .map((key) => query.get(key))
+        .filter(Boolean)
+        .join(' / ')
+        .slice(0, 200);
+
+    function showStatus(message, failed) {
+        status.textContent = message;
+        status.classList.toggle('is-error', failed);
+    }
+
+    contactForm.hidden = false;
+    contactForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        button.disabled = true;
+        showStatus(contactForm.dataset.sending, false);
+        try {
+            const response = await fetch(contactForm.action, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...Object.fromEntries(new FormData(contactForm)), source })
+            });
+            if (response.ok) {
+                contactForm.reset();
+                showStatus(contactForm.dataset.success, false);
+            } else {
+                showStatus(response.status === 429 ? contactForm.dataset.rate : contactForm.dataset.error, true);
+            }
+        } catch {
+            showStatus(contactForm.dataset.error, true);
+        } finally {
+            button.disabled = false;
+            status.focus();
+        }
+    });
+}
+
 const demoTabs = Array.from(document.querySelectorAll('.demo-tab'));
 
 if (demoTabs.length) {

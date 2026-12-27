@@ -128,6 +128,23 @@
 .contact-grid .section-copy { margin-top: 24px; max-width: 540px; }
 .contact-actions { display: flex; align-items: center; flex-direction: column; gap: 20px; }
 .contact-email { font-size: 15px; color: var(--muted); }
+.contact-form { max-width: 760px; margin-top: 44px; padding: 34px 36px; background: white; border: 1px solid var(--line); border-radius: 14px; }
+.contact-form[hidden] { display: none; }
+.contact-grid > .contact-form { grid-column: 1 / -1; max-width: none; margin-top: 0; }
+.form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+.form-field { display: block; margin-bottom: 20px; }
+.form-field > span { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.form-field input, .form-field textarea { display: block; width: 100%; padding: 11px 14px; border: 1px solid #8596a8; border-radius: 8px; background: white; color: var(--ink); font: inherit; font-size: 16px; line-height: 1.5; }
+.form-field textarea { resize: vertical; }
+.form-field input:focus-visible, .form-field textarea:focus-visible { outline: 3px solid #554bdc55; outline-offset: 1px; border-color: var(--purple); }
+.form-trap { position: absolute; left: -9999px; }
+.form-note { margin-bottom: 20px; font-size: 14px; color: var(--muted); }
+.form-note a { text-decoration: underline; text-underline-offset: 3px; }
+.contact-form button { border: 0; }
+.contact-form button:disabled { opacity: .6; cursor: default; }
+.form-status { margin-top: 16px; font-weight: 600; color: var(--ink); }
+.form-status:empty { display: none; }
+.form-status.is-error { color: #b3261e; }
 .site-footer { padding: 56px 0 24px; background: white; }
 .footer-grid { display: flex; align-items: start; justify-content: space-between; gap: 32px; }
 .footer-brand { color: var(--ink); font-size: 22px; font-weight: 750; letter-spacing: -.05em; }
@@ -338,6 +355,8 @@
     .approach-steps p { grid-column: 2; }
     .contact-grid { gap: 32px; }
     .contact-actions { align-items: start; }
+    .form-row { grid-template-columns: 1fr; }
+    .contact-form { padding: 28px 24px; }
     .footer-grid { flex-direction: column; }
     .footer-bottom { flex-direction: column; gap: 6px; }
     .page-main { padding: 48px 0 64px; }

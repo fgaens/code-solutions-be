@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "code-solutions-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "contact.codesolutions.be", "custom_domain": true }],
+  "send_email": [{ "name": "EMAIL", "destination_address": "info@codesolutions.be" }],
+  "ratelimits": [{ "name": "RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
+  "vars": {
+    "ALLOWED_ORIGIN": "https://www.codesolutions.be",
+    "MAIL_FROM": "website@codesolutions.be",
+    "MAIL_TO": "info@codesolutions.be"
+  }
+}

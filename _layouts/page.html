@@ -15,6 +15,7 @@ layout: compress
             <div class="article-body content">
                 {{ content }}
             </div>
+            {% if page.contact_form %}{% include contact-form.html %}{% endif %}
         </div>
     </main>
     {% include footer.html %}

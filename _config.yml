@@ -29,6 +29,9 @@ github_username-2: Mi3k3
 # Cloudflare Web Analytics
 cloudflare-analytics-token: e0bd4820c38342a68fe891134f57eb46
 
+# Contact form Worker (workers/contact)
+contact-form-endpoint:
+
 # Disqus
 disqus-shortname: thedevslot
 
@@ -69,6 +72,7 @@ collections:
 exclude:
   - AGENTS.md
   - openspec/
+  - workers/
   - social/
   - .opencode/
   - .sass-cache/

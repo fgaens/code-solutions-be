@@ -4,6 +4,7 @@ layout: page
 lang: nl
 summary: We helpen je om je netwerk, accounts en bedrijfsgegevens beter te beveiligen, met maatregelen die passen bij je onderneming.
 image: "/assets/images/networking.jpeg"
+contact_form: true
 ---
 
 Wie heeft toegang tot je bedrijfsgegevens? Wat gebeurt er als je belangrijkste toepassing uitvalt? We bekijken samen hoe je vandaag werkt en waar je de beveiliging kan verbeteren.

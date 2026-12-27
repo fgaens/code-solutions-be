@@ -10,6 +10,7 @@ global:
   blog: Blog
   projects: Projects
   ai-course: AI Course
+  privacy: Privacy
 
   read-more: Read more
   send-mail: Send us an email
@@ -86,6 +87,24 @@ home:
   contact_title: What would you like to build?
   contact_description: Have an idea for a project or a system that could work better? Tell us what you have in mind.
   footer_note: Thoughtful technology. Personal collaboration.
+
+contact_form:
+  name: Name
+  company: Company (optional)
+  email: Email
+  phone: Phone (optional)
+  message: How can we help you?
+  privacy: We only use your details to reply to you. Read our
+  privacy_link: privacy policy
+  submit: Send your message
+  sending: Your message is being sent.
+  success: Thank you, your message has been sent. We'll be in touch soon.
+  error: Your message was not sent. Try again or email info@codesolutions.be.
+  rate: You have just sent several messages. Try again in a minute.
+
+privacy:
+  title: Privacy policy
+  description: Which data Code Solutions processes when you visit this website or get in touch.
 
 demos:
   eyebrow: Interactive demos

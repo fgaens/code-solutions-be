@@ -4,6 +4,7 @@ layout: page
 lang: en
 summary: We help you better protect your network, accounts and business data, with measures that suit your company.
 image: "/assets/images/networking.jpeg"
+contact_form: true
 ---
 
 Who has access to your business data? What happens if your most important application goes down? Together we look at how you work today and where you can improve security.
