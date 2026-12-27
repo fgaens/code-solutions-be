@@ -1,5 +1,5 @@
 ---
-title: "Cyberveiligheid voor kmo’s in Bilzen-Hoeselt: drie vragen voor zaakvoerders"
+title: "Hoe cyberveilig is jouw onderneming? Drie vragen voor zaakvoerders"
 layout: post
 lang: nl
 post-image: "/assets/images/networking.jpeg"
@@ -30,6 +30,6 @@ Stel dat zes medewerkers acht uur lang geen orders kunnen verwerken. Aan een ver
 
 Bepaal welke toepassing als eerste weer beschikbaar moet zijn. Spreek een maximale hersteltijd af en laat je IT-partner met een hersteltest aantonen of die haalbaar is.
 
-## Je bedrijfsnetwerk in Bilzen-Hoeselt
+## Een veilig netwerk voor lokale ondernemingen
 
 Bij Code Solutions help ik lokale ondernemers met het [ontwerp en de installatie van hun bedrijfsnetwerk]({% link _services/3-networking-nl.md %}). Wil je bijvoorbeeld de toegang voor leveranciers scheiden van het netwerk waarop je medewerkers werken? [Neem contact op](mailto:info@codesolutions.be) om je situatie te bespreken.
