@@ -6,7 +6,7 @@
         </div>
         <div class="services-grid">
             {% assign services = site.services | where: 'lang', site.lang | sort: 'path' %}
-            {% assign service_icons = 'code,web,network,automation' | split: ',' %}
+            {% assign service_icons = 'code,web,network,automation,security' | split: ',' %}
             {% for service in services %}
                 {% assign service_icon = service_icons[forloop.index0] %}
                 {% include service-card.html %}

@@ -30,6 +30,6 @@ Eén dag kan je misschien nog opvangen. Kunnen je medewerkers enkele dagen niet 
 
 Bepaal welke toepassing als eerste weer beschikbaar moet zijn. Spreek een maximale hersteltijd af en laat je IT-partner met een hersteltest aantonen of die haalbaar is.
 
-## Een veilig netwerk voor lokale ondernemingen
+## Cyberveiligheid voor lokale ondernemingen
 
-Bij Code Solutions help ik lokale ondernemers met het [ontwerp en de installatie van hun bedrijfsnetwerk]({% link _services/3-networking-nl.md %}). Wil je bijvoorbeeld de toegang voor leveranciers scheiden van het netwerk waarop je medewerkers werken? [Neem contact op](mailto:info@codesolutions.be) om je situatie te bespreken.
+Bij Code Solutions help ik lokale ondernemers om hun netwerk, accounts en bedrijfsgegevens beter te beveiligen. Bekijk de dienst [Cyberveiligheid]({% link _services/5-cybersecurity-nl.md %}) of [neem contact op](mailto:info@codesolutions.be) om je situatie te bespreken.
